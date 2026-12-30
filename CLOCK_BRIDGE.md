@@ -97,3 +97,9 @@ produce torus coordinates `(-1,-1)` from `(i,i)`. The exact C19 transport
 level changes from 40 to 64. Raw bilinear mode multiplication therefore
 does not preserve that selected spectral level and cannot alone be its
 Hecke operation. A coupled or projected native correspondence remains open.
+
+The first chi feedback leg is now exact as well: the neighbor's chi
+displacement becomes `4h²x` after one native step. The sum of squared
+weights for one immediate reversal of a C19 bond is 36. These facts make
+chi a credible feedback channel, but neither is a two-step return theorem
+or a source of the variable prime coefficient required by Hecke.

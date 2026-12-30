@@ -109,6 +109,12 @@ character multiplication as
 a level-preserving Hecke operation on that mode. The second multiplication
 stage and any native prime-indexed operator remain open.
 
+A chi feedback control now proves that the same prepared displacement reaches
+the face neighbor with amplitude `4h²x` in chi after one native update.
+The fixed C19 two-bond reversal weight sum is 36. This verifies an outward
+chi leg and a geometric path count; it does not yet prove a complete
+chi-mediated return or the variable prime correction in a Hecke rule.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

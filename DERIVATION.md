@@ -560,3 +560,20 @@ respectively. A raw product is not level preserving on this mode. A
 Hecke candidate needs an independently derived correspondence that acts
 on the same spectral state space and has the prime-indexed composition
 law; none is proved here.
+
+## Chi feedback control
+
+For the same explicit launch, the pinned chi gradient and first update
+at the face-neighbor receiver are
+
+\[
+\operatorname{gradC}_{0}(\text{receiver})=-4x,\qquad
+\chi_{0}^{\text{next}}(\text{receiver})=4h^2x.
+\]
+
+Thus chi physically carries the first leg of a possible feedback path.
+Lean also sums the weights squared over native reverse-bond choices:
+six faces of weight two and twelve edges of weight one give 36. This
+is a fixed geometric path weight. The sum does not assert that all these
+paths make a full dynamical return, or that an action-selected
+prime-indexed operation has the `pI` term of the weight-two Hecke law.

@@ -53,6 +53,12 @@
     so uncorrected bilinear mode multiplication cannot be the needed
     level-preserving Hecke correspondence. A physically selected projection
     or coupled spectral operation would be a new theorem.
+11. Chi feedback is a plausible source of return paths. The exact
+    one-step chi propagation and fixed 36 weighted reversal sum now
+    pass Lean, but the sum is not the response of a full two-step native
+    evolution. It has no prime label. A genuine `pI` contribution needs
+    an action-derived prime-indexed correspondence and a proof of its
+    complete composition, including all competing paths and normalizations.
 
 The modular identification is externally known for Cremona 15a8 / LMFDB
 15.a7 and newform 15.2.a.a; it is not proved in Lean. The strongest next

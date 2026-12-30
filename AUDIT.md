@@ -187,3 +187,9 @@ sets contain only `propext`, `Classical.choice`, and `Quot.sound`.
 The full owner build through Stage 20 completed 7,611 jobs with pinned
 C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` and the shared
 environment. A source scan found no `sorry`, `admit`, or custom `axiom`.
+
+The chi feedback control adds `native_chi_face_gradient`,
+`native_chi_face_step`, and `c19_reverse_path_weight_square_sum` to
+Stage 20. They use the pinned chi gradient, centered update, and exact
+18-direction weights. Their printed axiom sets contain only `propext`,
+`Classical.choice`, and `Quot.sound`. No full chi return is claimed.

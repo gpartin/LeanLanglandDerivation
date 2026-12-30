@@ -48,6 +48,46 @@ private theorem product_receiver_area_lap (x y : ℝ) :
     receiver_neighbor_source_iff,
     LeanEinstein.V37Substrate.c19Weight]
 
+private theorem product_launch_chi0 (x y : ℝ) (site : CubicSite) :
+    (productLaunch x y).chi site 0 =
+      if site = productSource then (x : ℂ) else 0 := by
+  simp [productLaunch]
+
+private theorem product_receiver_chi_lap (x y : ℝ) :
+    lap (productLaunch x y).chi productReceiver 0 = -2 * (x : ℂ) := by
+  change scalarC19Laplacian infiniteGeometry
+    (fun site => (productLaunch x y).chi site 0) productReceiver = _
+  simp only [product_launch_chi0]
+  simp [scalarC19Laplacian, receiver_ne_source,
+    receiver_neighbor_source_iff,
+    LeanEinstein.V37Substrate.c19Weight]
+
+/-- The same explicit launch sends a chi displacement toward the face
+receiver through the native spring. This is an outward leg, not yet a
+closed return path. -/
+theorem native_chi_face_gradient (x y : ℝ) :
+    gradC (productLaunch x y) productReceiver 0 = -4 * (x : ℂ) := by
+  unfold gradC
+  simp only [regulatorGradient, c3Add, c3ScaleReal, adj]
+  rw [product_receiver_chi_lap]
+  simp [productLaunch, receiver_ne_source]
+  ring
+
+theorem native_chi_face_step (h x y : ℝ) :
+    (next h (productLaunch x y) (productLaunch x y)).chi productReceiver 0 =
+      4 * (h : ℂ) ^ 2 * (x : ℂ) := by
+  simp only [next, advance]
+  rw [native_chi_face_gradient]
+  simp [productLaunch, receiver_ne_source]
+  ring
+
+/-- Fixed two-bond reversal weight for the native 6 face and 12 edge
+directions. This is a geometric path sum, not a Hecke coefficient. -/
+theorem c19_reverse_path_weight_square_sum :
+    (∑ d : LeanEinstein.V37Substrate.C19Neighbor,
+      LeanEinstein.V37Substrate.c19Weight d ^ 2) = 36 := by
+  norm_num [LeanEinstein.V37Substrate.c19Weight, Fin.sum_univ_succ]
+
 /-- The exact pinned-action matter gradient at a face neighbor contains
 the signed bilinear term. Its coefficient uses the native face weight 2. -/
 theorem native_first_product_gradient (x y : ℝ) :
@@ -116,6 +156,9 @@ theorem quarter_character_product_changes_level :
 
 #print axioms native_first_product_gradient
 #print axioms native_first_product_step
+#print axioms native_chi_face_gradient
+#print axioms native_chi_face_step
+#print axioms c19_reverse_path_weight_square_sum
 #print axioms cubic_character_product
 #print axioms cubic_character_power
 #print axioms quarter_character_product_changes_level
