@@ -38,7 +38,9 @@ of the GL₂ Hecke correction. See the derivation for the exact scope.
 
 Stage 9 proves the exact `k_z=0` reduction and that its waves are uniform
 across the third direction, rather than localized on a two-dimensional
-surface. It tests prime-three momentum refinement on a real C19 mode and
+surface. A separate exact-stencil calculation shows a field isolated on
+one plane couples to the adjacent layer. Stage 9 also tests prime-three
+momentum refinement on a real C19 mode and
 proves that this direct pullback fails to preserve level 40 or commute with
 native transport. A summed prime-indexed correspondence remains open.
 

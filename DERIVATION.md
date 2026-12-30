@@ -239,6 +239,11 @@ sector of waves **uniform through the third direction**. This does not
 derive a boundary field, a surface localization mechanism or a holographic
 dual. A boundary theory would need its own action-derived invariant space
 and a justified map to the bulk observables.
+An independent test places a unit field on `z=0` and zero field elsewhere.
+The exact weighted C19 neighbor difference at `(0,0,1)` is `−6`, so that
+particular plane-supported state immediately couples to the bulk. This is
+a transport-stencil calculation, not a theorem excluding every possible
+surface mode of the nonlinear two-field equations.
 
 The physically allowed cosine pair `(1/2, -2/5)` lies exactly at level
 `λ=40`. Tripling both planar momenta uses the standard identity

@@ -27,6 +27,24 @@ theorem native_planar_restriction (kx ky : ℝ) :
   simp [planarMomentum, planarSymbol, cosineSymbol]
   ring
 
+/-- The weighted C19 neighbor difference underlying the Fourier symbol. -/
+def nativeWeightedDifference (f : LeanDirac.InfiniteCubicSite → ℝ)
+    (s : LeanDirac.InfiniteCubicSite) : ℝ :=
+  ∑ d : LeanDirac.C19Neighbor,
+    LeanDirac.c19Weight d * (f s - f (LeanDirac.infiniteC19Neighbor s d))
+
+def planeIndicator (s : LeanDirac.InfiniteCubicSite) : ℝ :=
+  if s 2 = 0 then 1 else 0
+
+/-- A field present on one plane has a nonzero native weighted difference
+on the adjacent layer. Merely selecting a plane is not an invariant
+surface sector for this stencil. -/
+theorem isolated_plane_leaks_to_adjacent_layer :
+    nativeWeightedDifference planeIndicator ![(0:ℤ), 0, 1] = -6 := by
+  norm_num [nativeWeightedDifference, planeIndicator,
+    LeanDirac.infiniteC19Neighbor, LeanDirac.c19Coord,
+    LeanDirac.c19Weight, Fin.sum_univ_succ]
+
 /-- Triple momentum multiplication sends cosine `c` to this polynomial. -/
 def tripleCosine (c : ℚ) : ℚ := 4*c^3-3*c
 
@@ -89,6 +107,7 @@ theorem triple_pullback_not_transport_symmetry :
 
 #print axioms native_planar_restriction
 #print axioms planar_character_uniform_in_third_direction
+#print axioms isolated_plane_leaks_to_adjacent_layer
 #print axioms triple_refinement_not_level40
 #print axioms physical_triple_refinement_changes_level
 #print axioms triple_pullback_not_transport_symmetry

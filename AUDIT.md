@@ -61,6 +61,7 @@ full owner build completed 7,569 Lake jobs. Its printed theorem audits
 contained only `propext`, `Classical.choice`, and `Quot.sound`.
 Stage 9 proves `native_planar_restriction`,
 `planar_character_uniform_in_third_direction`,
+`isolated_plane_leaks_to_adjacent_layer`,
 `physical_triple_refinement_changes_level`, and
 `triple_pullback_not_transport_symmetry`. These use the pinned native
 symbol and the classical real cosine triple-angle identity; none asserts
