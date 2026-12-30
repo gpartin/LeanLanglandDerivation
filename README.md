@@ -15,7 +15,15 @@ the full planar family. See [DERIVATION.md](DERIVATION.md) for equations and
 The second stage proves a modulo-eight obstruction to primitive projective
 points. Standard local arithmetic then rules out a rational point on the
 spectral curve, so it cannot be identified over `ℚ` with its proposed
-Jacobian. The Jacobian and modular-form questions remain open.
+Jacobian. Formalizing the general Jacobian theorem and the modular-form
+identification remain open.
+
+Stage 3 verifies an explicit quartic-to-elliptic covering formula and the
+change to a small integral Weierstrass equation. Applying the established
+binary-quartic Jacobian theorem identifies the companion curve
+mathematically. The general geometric theorem itself is not formalized here;
+the modular identification remains open. The small Jacobian model's
+discriminant and finite bad-prime counts are recorded in the derivation.
 
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about

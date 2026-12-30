@@ -30,6 +30,11 @@ def jacobian_count(p):
                    for x in range(p))
 
 
+def minimal_model_count(p):
+    return 1 + sum((w*w + u*w + w - u**3 - u*u) % p == 0
+                   for u in range(p) for w in range(p))
+
+
 def eta_coefficients(limit):
     coeff = [0] * (limit + 1)
     coeff[1] = 1
@@ -43,6 +48,10 @@ def eta_coefficients(limit):
 
 def main():
     coeff = eta_coefficients(199)
+    for p, expected in ((2, -1), (3, -1), (5, 1)):
+        observed = p + 1 - minimal_model_count(p)
+        assert observed == expected == coeff[p]
+        print(f"minimal model p={p}: a_p={observed}")
     rows = []
     for p in primes_through(199):
         if p <= 5:

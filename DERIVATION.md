@@ -73,3 +73,72 @@ Thus the projective curve has no `ℚ₂` point and no `ℚ` point. It cannot be
 isomorphic over `ℚ` to its Jacobian, which has a rational identity point.
 The candidate Jacobian equation may still be correct: a genus-one torsor can
 have the same good-prime point counts as its Jacobian without a rational point.
+
+## The companion curve
+
+For the lattice-derived quartic `v²=f(x)`, the verified invariants are
+`I=16`, `J=−20608`, with `4I³−J²=−424673280 ≠ 0`.
+The [binary-quartic Jacobian theorem](https://intlpress.com/site/pub/files/_fulltext/journals/cjm/2016/0004/0001/CJM-2016-0004-0001-a001.pdf#page=37)
+then assigns the smooth projective quartic curve a genus-one structure and
+the Jacobian
+
+`E: Y²=X³−27IX−27J = X³−432X+556416`.
+
+This applies even though the curve has no rational point. Its smooth
+projective model is birational to the spectral curve by the Lean-verified
+affine maps; uniqueness of the smooth projective model is classical algebraic
+geometry. These general geometric theorems are **applied**, not proved in
+our Lean library. The particular invariant values and nonzero discriminant
+are checked locally.
+
+As an independent concrete check, Stage 3 defines the quartic Hessian
+`H=16(27x⁴+56x³−26x²+56x+27)` and sextic covariant
+`G=2048(x²−1)(x⁴+x³+6x²+x+1)`. Lean proves the covariant identity
+`H³−768Hf²+1318912f³=27G²`. It also verifies that, for `v≠0`,
+
+`X=3H/(4v²),  Y=27G/(8v³)`
+
+satisfy `E` whenever `v²=f(x)`. The [classical covering-map theorem](https://ntrg.math.unideb.hu/Cremona2024Talk.pdf#page=49)
+identifies its projective extension as a degree-four map, the usual
+2-covering. The local Lean statement proves the affine point equation,
+not degree, extension across `v=0`, or an isomorphism of curves.
+
+Lean also verifies the invertible change of affine Weierstrass coordinates
+`X=144u+60`, `Y=864(2w+u+1)` between `E` and
+`w²+uw+w=u³+u²`. This identifies two equations for the **Jacobian**;
+it does not identify the spectral curve with either one.
+
+Because the spectral curve fails locally at 2, it is not a locally soluble
+member of the Tate–Shafarevich group. Good-prime count agreement alone
+cannot establish local solubility or the bad-prime Euler factors.
+
+## Point counts and local factors
+
+At a prime where the spectral curve and its Jacobian have smooth proper
+reduction, the reduced genus-one curve is a torsor under its Jacobian.
+[Lang's theorem over finite fields](https://math.mit.edu/~poonen/papers/Qpoints.pdf#page=171)
+gives that torsor a finite-field point. Choosing it identifies the two
+curves over that finite field, so their **projective** point counts agree
+at every such prime. This is a general theorem applied to this example;
+the Lean library does not formalize Lang's theorem or the smooth models.
+The exact script independently checks 43 primes from 7 through 199 and
+includes the quartic's two possible points at infinity.
+
+For the small integral Jacobian model, the Weierstrass quantities are
+`b₂=5`, `b₄=b₆=b₈=1`, `c₄=1`, and minimal discriminant `Δ=−15`.
+Lean verifies `c₄`, `Δ`, and `j=−1/15` from the displayed formulas.
+The standard discriminant criterion then gives good reduction away from
+3 and 5 and multiplicative reduction at 3 and 5. Exact enumeration on the
+small model gives `a₂=−1`, `a₃=−1`, `a₅=1`, matching the eta series.
+The local factors of the **Jacobian** are therefore
+`(1+3⁻ˢ)⁻¹` and `(1−5⁻ˢ)⁻¹` at 3 and 5, respectively.
+These local-reduction deductions are classical arithmetic, not Lean
+theorems here. The spectral curve's particular quartic model also has
+bad behavior at 2; do not equate the reduction of that model with the
+Jacobian's good reduction at 2.
+
+Equality with the eta-product L-function at **all** good primes still
+requires an established modularity/unique-newform identification. The
+finite coefficient checks alone do not supply it. The existence of this
+classical modularity correspondence should not be described as a new
+Langlands theorem derived from the action.

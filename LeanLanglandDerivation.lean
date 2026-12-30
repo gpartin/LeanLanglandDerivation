@@ -1,2 +1,3 @@
 import LeanLanglandDerivation.Stage1Spectrum
 import LeanLanglandDerivation.Stage2LocalObstruction
+import LeanLanglandDerivation.Stage3JacobianCover
