@@ -46,3 +46,12 @@ point assumption. For the native Hecke mechanism, the next target is a
 prime-indexed operator on one action-derived state space, together with a
 signed two-step path decomposition. The current residue and direction
 counts do not construct that operator.
+
+Stage 9 checks the proposed planar escape route more closely. The native
+`k_z=0` character is uniform across all `z` layers, so it is not evidence
+of holography or surface confinement. Prime-three momentum rescaling sends
+a real level-40 C19 mode to level `40+1056/125` and fails to commute with
+the exact transport multiplier. This rules out that simple pullback as the
+native Hecke operator. A weighted sum over all index-three refinements
+could behave differently; no action-derived weights, invariant state
+space or two-step composition law have been established.

@@ -225,3 +225,32 @@ bijection are **not formalized here**. The planar slice is selected by the
 analysis; the Dirac signs have not been shown to produce positive Hecke
 path multiplicities; and the native action has not selected prime-indexed
 refinements or a common space on which their operators act.
+
+## Planar reduction and the prime-three refinement test
+
+Stage 9 proves directly from the pinned C19 stencil that setting `k_z=0`
+gives the exact planar transport symbol
+
+`λ(k_x,k_y,0) = 40 - 16(cos k_x + cos k_y) - 8 cos k_x cos k_y`.
+
+The associated lattice character has identical phase at sites with the
+same `x,y` coordinates, regardless of `z`. Thus the selected plane is a
+sector of waves **uniform through the third direction**. This does not
+derive a boundary field, a surface localization mechanism or a holographic
+dual. A boundary theory would need its own action-derived invariant space
+and a justified map to the bulk observables.
+
+The physically allowed cosine pair `(1/2, -2/5)` lies exactly at level
+`λ=40`. Tripling both planar momenta uses the standard identity
+`cos(3k)=4 cos³(k)-3 cos(k)` and gives `λ=40+1056/125`.
+Lean proves that real momenta with these cosines exist and verifies both
+levels using the full native symbol. On the Fourier-side cosine-field
+space, Stage 9 also defines the exact transport multiplier and the direct
+triple-momentum pullback. A constant-field witness shows these operators
+do not commute. Consequently this natural prime-three rescaling is not a
+symmetry of the selected spectral curve or of the native linear transport.
+
+This is a test of **one** candidate. A classical Hecke operator sums over
+all index-`p` sublattices and includes normalization; it is not simply
+the map `k ↦ pk`. The planar direction count and this counterexample
+neither construct nor exclude a more subtle native correspondence.

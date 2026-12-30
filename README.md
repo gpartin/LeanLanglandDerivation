@@ -36,6 +36,12 @@ refinements. The planar and full three-dimensional direction counts differ;
 the latter cannot realize the simple two-step scalar-return explanation
 of the GL₂ Hecke correction. See the derivation for the exact scope.
 
+Stage 9 proves the exact `k_z=0` reduction and that its waves are uniform
+across the third direction, rather than localized on a two-dimensional
+surface. It tests prime-three momentum refinement on a real C19 mode and
+proves that this direct pullback fails to preserve level 40 or commute with
+native transport. A summed prime-indexed correspondence remains open.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

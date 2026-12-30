@@ -59,6 +59,15 @@ of the counts and any Hecke operator relation remain unformalized.
 The Stage 8 direct Lean compile passed with `-DwarningAsError=true`; the
 full owner build completed 7,569 Lake jobs. Its printed theorem audits
 contained only `propext`, `Classical.choice`, and `Quot.sound`.
+Stage 9 proves `native_planar_restriction`,
+`planar_character_uniform_in_third_direction`,
+`physical_triple_refinement_changes_level`, and
+`triple_pullback_not_transport_symmetry`. These use the pinned native
+symbol and the classical real cosine triple-angle identity; none asserts
+a surface-localized sector or a Hecke relation. The printed Stage 9 audits
+contain only `propext`, `Classical.choice`, and `Quot.sound`.
+The full owner build including Stage 9 completed successfully (7,571 Lake
+jobs); the source scan found no `sorry` or custom `axiom` declarations.
 The full project build completed at 7,563 jobs with the pinned shared
 environment. Printed audits of all new stage endpoints contained only
 `propext`, `Classical.choice`, and `Quot.sound`. The exact count script
