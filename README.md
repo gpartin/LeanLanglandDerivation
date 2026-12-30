@@ -121,6 +121,14 @@ It omits the time update and nonlinear matter response by design. The
 [ten-route mechanism screen](MECHANISM_SCREEN.md) records which candidate
 operators fail, which leads remain open, and the next discriminating test.
 
+Stage 22 computes the **full second centered time update** for the prepared
+chi/psi launch. Lean proves that the source chi response contains the spatial
+return `144h⁴x` alongside the evolved on-site and matter/area force, with no
+parameters added to the action. The explicit expanded formula and an
+independent exact-rational check are in [DERIVATION.md](DERIVATION.md) and
+`scripts/check_two_step_response.py`. This is a two-step response, not a
+prime-indexed operator or a Hecke relation.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

@@ -18,7 +18,7 @@ def chiNeighborTransfer (f : CubicSite → ℂ) (site : CubicSite) : ℂ :=
 def chiSourceDelta (a : ℂ) (site : CubicSite) : ℂ :=
   if site = productSource then a else 0
 
-private theorem two_bond_back_to_source_iff (d e : C19Neighbor) :
+theorem two_bond_back_to_source_iff (d e : C19Neighbor) :
     infiniteGeometry.neighbor
         (infiniteGeometry.neighbor productSource d) e = productSource ↔
       e = c19Reverse d := by

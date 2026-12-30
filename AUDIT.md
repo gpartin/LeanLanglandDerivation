@@ -205,3 +205,17 @@ C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` in the shared
 environment. The Lean source scan found no `sorry`, `admit`, or custom
 `axiom`; `git diff --check` passed. The independent point-count script
 matched 43 good primes through 199, which is evidence only.
+
+Stage 22 proves `first_chi_neighbor_step`,
+`native_total_neighbor_weight`, `first_chi_neighbor_weighted_sum`, and
+`second_chi_source_response`. The last theorem uses the actual two centered
+updates; its local force is defined directly from the pinned regulator and
+matter/area gradients. The printed axiom sets contain only `propext`,
+`Classical.choice`, and `Quot.sound`. The explicit expansion of that local
+force is checked independently by `scripts/check_two_step_response.py` at
+three exact-rational launch settings; it is not separately formalized in
+Lean. See the derivation for the precise formulas.
+The full owner build through Stage 22 completed 7,615 jobs with pinned
+C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` in the shared
+environment. `git diff --check` passed and the Lean source scan found no
+`sorry`, `admit`, or custom `axiom`.

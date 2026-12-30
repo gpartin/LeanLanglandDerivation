@@ -15,7 +15,7 @@ from the construction, not be assigned to a return path afterward.
 | --- | --- | --- |
 | 1. Chi-guided coverings | Stage 18 proves all three bare index-two planar covers move the quarter mode off level 40. The same failure occurs for nearest-neighbor transport. | Derive a chi-dependent cover that commutes with the full coupled dynamics and composes at every prime. Open. |
 | 2. Two-dimensional Dirac surface | Stage 9 proves the `k_z=0` plane wave is uniform across `z` and an isolated plane leaks. Stages 11–17 derive occupied rotating-layer equations and a numerical opposite-phase wall candidate with reduced axial confined levels. | Prove an infinite stable interface and a full two-dimensional Dirac mode, then a native prime operation on it. Open. |
-| 3. Chi memory and delayed feedback | Stage 20 proves a native one-step chi face response `4h²x`. Stage 21 proves that two *spatial neighbor-transfer* legs return `36a` to a point source. These are exact Lean results, not a full two-time-step solution. | Include the time update, on-site forces and matter coupling; obtain a variable `p` correction from native prime-indexed configurations. Open. |
+| 3. Chi memory and delayed feedback | Stages 20–21 prove the first chi face response and spatial two-bond return. Stage 22 proves the full two-step prepared source response, isolating `144h⁴x` and retaining the evolved chi/psi force. | Obtain a natural prime-indexed operation whose return varies as `p` and respects the coupled evolution. Open. |
 | 4. Coherent divisor clocks | Stage 19 proves prepared period-divisibility returns. Their decoded filters are idempotent and the prime-two filter fails the Hecke square. | An action-derived coherent operation richer than the prepared Boolean readout. The tested candidate fails. |
 | 5. Wave multiplication with chi conversion | Stage 20 proves `Ψ_next(receiver,0) = -4h²xy/19` for explicit native inputs. Fourier characters multiply by adding momenta, but the prepared quarter-mode product moves level 40 to 64. | A repeatable, level-preserving, prime-indexed operation with chi feedback. Raw product fails. |
 | 6. Face circulation and Dirac bits | Stage 8 counts projective directions: the simple planar `p=2` picture has three, while the full three-dimensional scalar-refinement picture has seven. The Dirac derivation supplies a free uniform-vacuum mode with mass set by chi. | Derive a physical two-dimensional state space and prime-indexed circulation operators, not a bit-count analogy. Open. |
@@ -27,11 +27,12 @@ from the construction, not be assigned to a return path afterward.
 ## Ranking and decision
 
 **Strongest physical lead:** combine 3 and 5. The pinned action demonstrably
-transports chi and generates a bilinear wave response. The next decisive test
-is a full two-step chi/matter update on a finite-support launch, with its
-return coefficient derived symbolically. A fixed return weight of 36 cannot
-by itself equal `p` for an arbitrary prime. A prime-dependent state space or
-configuration would need to emerge naturally.
+transports chi and generates a bilinear wave response. Stage 22 now proves
+the full two-step prepared source response: the spatial return contributes
+`144h⁴x`, while evolved local chi and matter/area forces also contribute.
+A fixed return weight of 36 cannot by itself equal `p` for an arbitrary
+prime. A prime-dependent state space or operation would need to emerge
+naturally.
 
 **Strongest arithmetic result:** 10. The prepared C19 spectral curve has
 genuine genus-one arithmetic, but its shared Jacobian with the nearest-neighbor
@@ -48,6 +49,6 @@ These failures are scoped to the stated preparations and operators.
 
 No route currently meets the Hecke test. This screen does not establish a
 Langlands correspondence from the action or a connection to the Riemann
-zeta zeros. The most useful near-term result is to compute the full native
-two-time-step response, then check whether any proposed prime-indexed
-configuration changes the return coefficient while preserving transport.
+zeta zeros. The two-step response is now calculated. The remaining bridge is
+an action-derived prime-indexed operation that preserves transport and
+satisfies Hecke composition without labels assigned after the calculation.

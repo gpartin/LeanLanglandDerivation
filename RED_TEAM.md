@@ -175,6 +175,14 @@ evolve the coupled fields for two time steps. A prime-dependent correction
 must be derived from a natural family of states or operators, not relabeled
 after calculating a path count.
 
+Stage 22 removes the narrower concern that the chi return was merely a
+spatial-path cartoon: the exact two-step native source response is now proved
+in Lean. The isolated return is `144h⁴x`, but the full result also contains
+the evolved on-site chi force and area coupling to psi. The source chi
+amplitude already changes with prepared matter `y` after one step. Thus
+neither 36 nor 144 is a universal physical return amplitude. No prime-indexed
+family, invariant spectral space, or Hecke recurrence is derived.
+
 The exact full wedge variation shows explicitly which transverse vector
 components the axial script omits. It also contains a quadratic wedge
 term whose pairing with the pre-existing area difference enters the

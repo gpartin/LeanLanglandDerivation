@@ -585,3 +585,43 @@ out-and-back path. The full field update also contains on-site terms, the
 centered time recurrence, and coupling to matter. The formula therefore
 cannot be read as the complete chi-mediated two-step response. Its fixed
 coefficient does not supply the variable `p` in a Hecke prime-square relation.
+
+## Complete two-step prepared chi response
+
+Stage 22 starts with equal old/current Cauchy layers carrying a point-source
+transverse chi displacement `x`, a point-source matter component `y`, and
+axial chi background 19. All amplitudes are real. The update is exactly
+`q₁=next h q₀ q₀`, `q₂=next h q₀ q₁`, using the pinned action gradients.
+At the source after step one, write `A=χ₁,0`, `B=χ₁,2`, `C=Ψ₁,0`,
+`D=Ψ₁,2`. Direct expansion gives
+
+```
+A = x - h²(48x + (409/361)xy² + 3x¹¹/19⁸)
+B = 19 - h²(19y² + 3x¹⁰/19⁷)
+C = (48/19)h²xy
+D = y - h²y(361 + y² + (409/361)x²).
+```
+
+The first evolved chi and area fields at the 18 neighbors obey
+`Σ w_d χ₁,0(d)=72h²x` and `Σ w_d W₁,1(d)=72h²xy`.
+Since `Σw_d=24`, the source area Laplacian is
+`G=24(AD-BC)-72h²xy`. The complete second source chi component is
+
+```
+χ₂,0 = (2-48h²)A - x + 144h⁴x - h²F,
+F = [C²+D²+3(A²+B²-361)⁵/19⁸]A + (2/361)DG.
+```
+
+`144h⁴x` comes from the 36 weighted reverse-bond paths and the factor
+two in the chi spring gradient. `F` contains the evolved on-site regulator,
+matter density and area coupling. The initial matter `y` affects both `A`
+and `F`; it is not legitimate to identify the isolated return term with the
+whole response. Lean's `second_chi_source_response` proves the exact
+two-step identity with `F` represented by `chiLocalForce q₁ source`.
+`scripts/check_two_step_response.py` independently expands that force and
+checks the displayed closed form using exact rational arithmetic.
+
+There is no prime label or `pI` Hecke correction in this launch. The local
+amplitudes and time step are prepared values. Changing them can change the
+total chi response, but cannot by itself establish a family of operators
+obeying Hecke composition.
