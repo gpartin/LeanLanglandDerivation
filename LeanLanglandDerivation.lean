@@ -29,3 +29,4 @@ import LeanLanglandDerivation.Stage28TranslationHeckeTest
 import LeanLanglandDerivation.Stage29SpinRouteScreen
 import LeanLanglandDerivation.Stage30SpinPrimePowerTest
 import LeanLanglandDerivation.Stage31TransverseCoreChannels
+import LeanLanglandDerivation.Stage32TransverseParity

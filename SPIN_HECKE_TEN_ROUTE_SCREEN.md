@@ -76,3 +76,9 @@ native transverse chi/matter channels; finite-box rotating-core
 calculations find localized linear modes but not an eight-component
 Dirac embedding. The best surviving candidate must use genuinely
 distinct prime-dependent paths on a proved common state space.
+
+Stage 32 then proves a native parity symmetry of the complete nonlinear
+update that fixes the prepared core and isolates the transverse chi/matter
+response. This supplies an action-level reason for the candidate **large
+component sector**; it still does not furnish the cubical Dirac readout
+or the prime-dependent paths.

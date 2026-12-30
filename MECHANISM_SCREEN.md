@@ -49,6 +49,12 @@ levels cannot establish a stable surface Dirac branch.
 filters (4), raw wave product (5), direct Fourier refinement (within 6/10),
 and single-axis translations indexed by distance (11).
 
+Stage 32 proves the prepared live core is fixed by an exact native
+parity symmetry and that its transverse chi/matter response is the
+odd component sector. This closes the **component-support** concern
+for that core, but neither selects a four-component cubical spinor
+subspace nor constructs prime-indexed operators.
+
 Stage 29 strengthens the bare-cover result: **even arbitrary fixed complex
 spin weights** on its three index-two branches fail to commute with native
 transport on the prepared physical level. Its separate inverse-pair theorem

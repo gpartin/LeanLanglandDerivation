@@ -364,3 +364,20 @@ axiom sets for Stages 30–31 contain only `propext`, `Classical.choice`,
 and `Quot.sound`. `scripts/check_chi_dressed_sector.py` and
 `scripts/check_radial_tangent_modes.py` are finite periodic-box numerical
 controls; their eigenspaces are not a Lean-proved occupied Dirac fiber.
+
+Stage 32 proves `parity_wedge`, `parity_chi_density`,
+`parity_psi_density`, `parity_matter_adjoint`,
+`parity_chi_adjoint`, `parity_chi_lap`, `parity_area_lap`,
+`parity_field_area_lap`, `parity_gradP`, `parity_gradC`,
+`parity_native_next`, `parity_involution`,
+`parity_fixes_live_profile`, `parity_flips_transverse_profile`,
+`parity_odd_has_transverse_support`,
+`parity_perturbed_live_profile`, and
+`opposite_transverse_updates_are_parity_partners`, and
+`paired_update_even_channels_equal`. The exact nonlinear
+symmetry holds for arbitrary infinite-lattice fields from the pinned
+action-derived update. It fixes the prepared core and identifies the
+transverse chi/matter odd support. A formal theorem that differentiates
+this symmetry to the full tangent is still absent. Parity is not a
+spin-1/2 or eight-component Dirac representation. Printed endpoint
+axiom sets contain only `propext`, `Classical.choice`, and `Quot.sound`.

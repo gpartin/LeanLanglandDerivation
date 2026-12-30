@@ -25,6 +25,26 @@ contains chi channel 1 and matter channels 0 and 2. They are exact local
 algebra from the pinned action. They do not prove an eight-component
 cubical Dirac map or an infinite-lattice tangent spectral theorem.
 
+[Stage 32](LeanLanglandDerivation/Stage32TransverseParity.lean) gives a
+stronger exact structural result. Define the internal parity
+
+```text
+S chi = (chi0, -chi1, chi2),   S psi = (-psi0, psi1, -psi2).
+```
+
+Lean proves `next(h, S old, S now) = S next(h, old, now)` for **arbitrary
+full fields**, including the weighted chi spring and area feedback. It
+proves the prepared live core is fixed by `S`, the transverse inputs are
+odd under `S`, and every odd field has precisely the transverse support
+above. Positive and negative transverse preparations remain exact
+parity partners after an update. Lean further proves their updated
+background chi components and occupied matter component agree at
+every site and any perturbation amplitude; the centered response has
+only transverse components. Differentiating this exact symmetry
+mathematically makes the odd tangent sector invariant; the derivative
+step itself is not yet formalized in Lean. This sector has many spatial
+degrees of freedom and is **not** a proved cubical spinor fiber.
+
 [Stage 30](LeanLanglandDerivation/Stage30SpinPrimePowerTest.lean)
 independently counts the small Jacobian over `F₇`: seven affine points
 plus its point at infinity, giving `a₇=0`. Stage 29 proved `a₂=-1` from
@@ -96,13 +116,12 @@ Stage 30 rules out matching both primes by changing one angle anyway.
 
 ## Decision
 
-We found a chi-supported transverse **component block** and localized
+We proved an exact chi-supported parity symmetry and found localized
 linear modes, but not an action-level invariant eight-component Dirac
 fiber or an intertwining cubical incidence map. Nor did we derive a
 prime-indexed operator. The best remaining route needs genuinely
 different `p`-dependent, chi-dressed paths on a proved common spinor
 space. A single repeated spin/clock route and the fixed bare covers are
-excluded. The next rigorous gate is to formalize the complete
-infinite-lattice tangent derivative and its transverse block in Lean,
-then derive (rather than choose) the map from its localized modes to
-the cubical Dirac representation.
+excluded. The next rigorous gate is to formalize the derivative consequence
+of Stage 32 in Lean and derive (rather than choose) a map from its
+localized odd modes to the cubical Dirac representation.

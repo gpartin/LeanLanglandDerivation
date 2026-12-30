@@ -265,3 +265,14 @@ the rotating frame by about `0.0021` on both boxes. A frequency-resolved
 chi dressing cancels the chi eigen-equation residual but leaves matter
 defects around `16` and `21`. Claiming an invariant eight-component
 electron or a native Hecke action from these numbers would be premature.
+
+Stage 32 upgrades the transverse-channel evidence: the unchanged
+nonlinear native update commutes with an exact internal parity, the
+prepared live core is parity fixed, and the transverse chi/matter
+directions are exactly its odd support. This supplies a rigorous reason
+for first-order block separation rather than relying solely on the
+finite-box zero-leakage calculation. The Lean file proves the symmetry
+and exact paired-update identity, not a general infinite-lattice
+Fréchet derivative theorem. A `Z₂` parity sector is far larger than a
+four-component spinor and does not by itself establish spin-1/2,
+localized particle stability, or any prime-indexed operation.

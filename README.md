@@ -194,6 +194,12 @@ transverse chi/matter channel algebra. Finite-box linearization finds
 localized rotating-core modes, but no small invariant cubical spinor
 sector or prime-indexed action. See [CHI_SUPPORTED_SPIN_GATE.md](CHI_SUPPORTED_SPIN_GATE.md).
 
+Stage 32 proves an exact parity symmetry of the full nonlinear native
+update that fixes the rotating-core orientation and makes its transverse
+chi/matter perturbations the odd component sector. This explains their
+linearized channel closure structurally, but does not identify that
+large sector with a cubical Dirac spinor or a Hecke action.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;
