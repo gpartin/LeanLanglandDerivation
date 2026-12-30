@@ -90,7 +90,9 @@ This closes the first multiplication handoff under the current action.
 The older two-stage cascade and signal restoration have not been ported.
 
 Lean also proves that pointwise products of exact lattice Fourier
-characters add their momenta. Two prepared planar quarter characters
+characters add their momenta and that an `n`th character power is its
+`n`th harmonic. This is Fourier algebra, not a proof of a physical
+`n`-stage multiplier circuit. Two prepared planar quarter characters
 produce torus coordinates `(-1,-1)` from `(i,i)`. The exact C19 transport
 level changes from 40 to 64. Raw bilinear mode multiplication therefore
 does not preserve that selected spectral level and cannot alone be its

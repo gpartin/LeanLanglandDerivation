@@ -103,7 +103,9 @@ C19Core infinite-lattice action gradient: prepared chi and matter inputs
 `x` and `y` create the adjacent matter component `-4h²xy/19` after one
 centered update. Pointwise products of exact Fourier characters add their
 momenta; at the prepared planar quarter mode this raw product changes the
-C19 transport level from 40 to 64. This excludes its uncorrected use as
+C19 transport level from 40 to 64. Lean also proves that an `n`th power
+of a spatial character is its `n`th harmonic. This excludes uncorrected
+character multiplication as
 a level-preserving Hecke operation on that mode. The second multiplication
 stage and any native prime-indexed operator remain open.
 

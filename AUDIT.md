@@ -179,9 +179,10 @@ environment. A Lean source scan found no `sorry`, `admit`, or custom `axiom`.
 Stage 20 imports the action-derived `C19Core.Extensions.InfiniteDynamics`
 gradient and next-state definitions. `native_first_product_gradient` and
 `native_first_product_step` prove the exact one-face bilinear response
-for explicit initial fields. `cubic_character_product` and
-`quarter_character_product_changes_level` prove the Fourier product
-identity and a level-changing quarter-mode control. Their printed axiom
+for explicit initial fields. `cubic_character_product`,
+`cubic_character_power`, and `quarter_character_product_changes_level`
+prove the Fourier product and harmonic identities and a level-changing
+quarter-mode control. Their printed axiom
 sets contain only `propext`, `Classical.choice`, and `Quot.sound`.
 The full owner build through Stage 20 completed 7,611 jobs with pinned
 C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` and the shared

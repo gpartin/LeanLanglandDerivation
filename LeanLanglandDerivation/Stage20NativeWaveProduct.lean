@@ -81,6 +81,25 @@ theorem cubic_character_product (k l : LatticeMomentum)
   simp only [cubicLatticeCharacter, phase, Complex.ofReal_add, mul_add,
     Complex.exp_add]
 
+/-- Repeating the same pointwise product `n` times gives the `n`th
+harmonic. The integer index is externally chosen; the action does not
+select primes. -/
+theorem cubic_character_power (k : LatticeMomentum)
+    (site : InfiniteCubicSite) (n : ℕ) :
+    cubicLatticeCharacter k site ^ n =
+      cubicLatticeCharacter (fun axis => (n : ℝ) * k axis) site := by
+  have phase : latticePhase (fun axis => (n : ℝ) * k axis) site =
+      (n : ℝ) * latticePhase k site := by
+    simp only [latticePhase, Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro axis _
+    ring
+  simp only [cubicLatticeCharacter, phase, Complex.ofReal_mul,
+    ← Complex.exp_nat_mul]
+  congr 1
+  push_cast
+  ring
+
 /-- Doubling the prepared planar quarter-wave character changes the exact
 C19 transport level from 40 to 64. A raw bilinear product is therefore
 not level-preserving on this mode. -/
@@ -98,6 +117,7 @@ theorem quarter_character_product_changes_level :
 #print axioms native_first_product_gradient
 #print axioms native_first_product_step
 #print axioms cubic_character_product
+#print axioms cubic_character_power
 #print axioms quarter_character_product_changes_level
 
 end

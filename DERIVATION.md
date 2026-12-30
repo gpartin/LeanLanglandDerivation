@@ -551,7 +551,9 @@ The sign and coefficient follow from the wedge, native face weight two,
 and negative-gradient update. Lean checks the explicit initial field and
 its one-step output. This is the first handoff of an analog multiplier.
 
-Pointwise multiplication of exact spatial characters adds momenta. At
+Pointwise multiplication of exact spatial characters adds momenta; an
+`n`th power produces the `n`th harmonic. This Fourier identity does not
+establish a reusable native `n`-stage circuit. At
 the selected planar quarter mode the coordinates square from `(i,i)`
 to `(-1,-1)`. The exact C19 transport symbol takes values 40 and 64,
 respectively. A raw product is not level preserving on this mode. A
