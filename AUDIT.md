@@ -282,3 +282,20 @@ The full owner build through Stage 25 completed 7,633 jobs with pinned
 C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` in the shared
 environment. `git diff --check` passed and the Lean source scan found
 no `sorry`, `admit`, or custom `axiom`.
+
+Stage 26 proves `live_core_wedge_tangent_components`,
+`copied_input_middle_wedge`, `copied_input_requires_axial_matter`,
+`dressed_core_wedge_tangent_zero`,
+`parallel_matter_wedge_unchanged`,
+`parallel_matter_area_lap_unchanged`,
+`parallel_core_matter_density`,
+`parallel_core_matter_gradient_zero`, and
+`parallel_core_matter_gradient_two`. The last two use the native
+action-derived matter gradient, not a fitted force. All printed axiom
+sets contain only `propext`, `Classical.choice`, and `Quot.sound`.
+The full owner build through Stage 26 completed 7,635 jobs with pinned
+C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff`. The Python
+probe reproduces its periodic finite-time controls from included code
+and needs only NumPy and SciPy. Numerical localized-core existence and
+long-time stability are not Lean theorems. Neither an occupied cubical
+spinor embedding nor an invariant eight-component sector has been proved.

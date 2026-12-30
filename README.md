@@ -153,6 +153,17 @@ rotation costs about 1272. The uniform occupied bulk has no negative
 full-field tangent levels in the numerical control, but no localized
 surface. See [PHASE_WALL_OBSTRUCTION.md](PHASE_WALL_OBSTRUCTION.md).
 
+Stage 26 checks a localized rotating chi core instead of the wall. Lean
+derives all three native wedge-response channels. A copied matter input
+requires axial matter dressing; chi response alone cannot cancel its
+middle wedge channel. A parallel matter dressing preserves the entire
+C19 area field exactly, but still changes the native onsite force.
+An independent finite-time replay evolves both fields on periodic boxes:
+the added matter stays concentrated at the core for the tested duration,
+while the wedge-neutral launch leaves its neutral channel on the first
+update. This does not construct an occupied Dirac spinor map. See
+[LIVE_CORE_SPIN_PROBE.md](LIVE_CORE_SPIN_PROBE.md).
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;
