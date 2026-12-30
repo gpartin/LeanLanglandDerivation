@@ -81,6 +81,15 @@ The derivation document gives a paper-level variational existence argument
 for an opposite-phase infinite interface; its compactness and positivity
 steps still need formalization and independent review.
 
+Stage 18 returns to the Langlands question. Lean tests the three natural
+index-two planar lattice coverings as a prime-indexed transfer. Their
+quarter-wave images have native transport levels 56, 64, and 56 instead
+of 40, so any positive fixed-weight sum fails to commute with native
+transport. Bare scalar refinement composes multiplicatively but lacks
+the weight-two prime-square Hecke correction. The same covering failure
+occurs for an ordinary nearest-neighbor stencil, so this is a scoped
+obstruction to these candidates, not a C19-specific Langlands mechanism.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

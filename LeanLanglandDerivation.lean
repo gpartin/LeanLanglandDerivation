@@ -15,3 +15,4 @@ import LeanLanglandDerivation.Stage14OccupiedWell
 import LeanLanglandDerivation.Stage15PhaseControl
 import LeanLanglandDerivation.Stage16AxialFourierControl
 import LeanLanglandDerivation.Stage17FullWedgeTangent
+import LeanLanglandDerivation.Stage18HeckeCoveringTest

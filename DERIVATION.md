@@ -492,3 +492,45 @@ both the square of the first wedge variation and a pairing of the
 Lean proves the exact wedge expansion and scalar norm-square identity.
 The complete native 12-real-component operator and its spectral modes
 have not yet been assembled or proved.
+
+## Native index-two covering operator test
+
+Stage 18 tests the first prime rather than assigning modular
+coefficients to a candidate after the fact. The three planar determinant-two
+covering matrices are
+\[
+A_0=\begin{pmatrix}1&0\\0&2\end{pmatrix},\qquad
+A_1=\begin{pmatrix}1&0\\1&2\end{pmatrix},\qquad
+A_\infty=\begin{pmatrix}2&0\\0&1\end{pmatrix}.
+\]
+Their images satisfy, respectively, the parity conditions “second
+coordinate even,” “coordinate sum even,” and “first coordinate even.”
+Lean verifies their determinants and that the matrices differ. Acting
+on Fourier torus coordinates gives the unfitted transfer
+\[
+T_2f(x,y)=f(x,y^2)+f(xy,y^2)+f(x^2,y).
+\]
+For the action-derived transport multiplier \(M_\lambda f=\lambda f\),
+the prepared mode \((x,y)=(i,i)\) has level 40. Its three covering images
+have levels **56, 64, 56**. Lean proves the exact commutator on the
+constant test function:
+\[
+(T_{2;a,b,c}M_\lambda-M_\lambda T_{2;a,b,c})1(i,i)
+=16a+24b+16c.
+\]
+Thus unweighted transfer and every fixed positive-weight version fail
+to commute with native transport on this mode. A single prime-two
+counterexample is enough to reject this proposed all-prime operator
+family on the full torus-function space. It does **not** rule out a
+different state space, dynamically derived signed transfer, or another
+prime-indexed construction.
+
+The bare scalar pullback \(R_n f(x,y)=f(x^n,y^n)\) does satisfy
+\(R_mR_n=R_{mn}\), but Lean proves it cannot satisfy the weight-two
+relation \(R_p^2=R_{p^2}+pI\) for any positive \(p\): apply both sides
+to the constant function. The same index-two covering test on ordinary
+square nearest-neighbor transport gives commutator
+\(4a+8b+4c\). Failure of unweighted covering transfer to preserve a
+nonconstant dispersion level is therefore generic, not a special
+arithmetic fingerprint of the C19 action. These tests narrow the search;
+they do not construct Hecke eigenvalues or establish Langlands emergence.

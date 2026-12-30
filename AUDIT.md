@@ -147,3 +147,19 @@ The full owner build through Stage 17 completed 7,605 jobs under the
 pinned shared environment. Direct `#print axioms` checks for the Stage
 14–17 endpoints reported only `propext`, `Classical.choice`, and
 `Quot.sound`; a Lean source scan found no `sorry` or custom `axiom`.
+Stage 18 adds `three_covering_determinants`,
+`three_covering_matrices_distinct`, `scalar_refinement_composition`,
+`scalar_refinement_no_hecke_square`,
+`covering_transfer_commutator_at_quarter`,
+`unweighted_covering_transfer_not_transport_symmetry`,
+`positive_covering_transfer_not_transport_symmetry`, and
+`nearest_covering_commutator_at_quarter`. The covering maps are explicit
+rank-two determinant-two preparations. Their interpretation as the
+three parity sublattices is elementary but not encoded as a sublattice
+classification theorem in Lean. The noncommutation theorem applies to
+the whole torus-function space with fixed weights; it does not classify
+other native state spaces or dynamically variable correspondences.
+The full owner build through Stage 18 completed 7,607 jobs with the
+pinned shared environment. Its printed endpoint axiom audits contain
+only `propext`, `Classical.choice`, and `Quot.sound`. The Lean source
+scan again found no `sorry` or custom `axiom`.

@@ -131,6 +131,21 @@ but no native selection mechanism for that CMB state or this interface
 sector has been proved. These results do not supply a Hecke action or
 advance the Langlands correspondence claim by themselves.
 
+Stage 18 rejects two particularly natural prime-indexed candidates.
+Scalar torus power pullback has pure multiplicative composition and no
+weight-two prime-square correction. The full determinant-two planar
+covering sum does have three directions, but it sends the prepared
+level-40 mode to levels 56, 64, and 56; every positive fixed-weight
+sum fails to commute with the action-derived transport multiplier.
+The same failure occurs for nearest-neighbor transport, so it is not
+special evidence against C19 arithmetic. These are operator tests on
+Fourier torus functions, not a theorem that the native action has no
+possible Hecke operators. The unproved bridge remains: find a single
+action-selected state space and prime-indexed maps that both respect
+native evolution and satisfy the Hecke relations with independently
+derived eigenvalues. Neither the elliptic curve nor the 2D interface
+currently supplies that bridge.
+
 The exact full wedge variation shows explicitly which transverse vector
 components the axial script omits. It also contains a quadratic wedge
 term whose pairing with the pre-existing area difference enters the
