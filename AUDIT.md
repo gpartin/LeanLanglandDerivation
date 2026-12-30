@@ -345,3 +345,22 @@ The prime-two point count is for the small Jacobian model, not the
 possibly bad affine quartic model at two. All printed axiom sets contain
 only `propext`, `Classical.choice`, and `Quot.sound`. The independent
 exact-fraction check is `scripts/check_spin_route_screen.py`.
+
+Stage 30 proves `small_curve_seven_affine_count`,
+`small_curve_seven_trace`, and
+`fixed_inverse_spin_powers_miss_two_or_seven`. The arithmetic count is
+for the small Jacobian model at the good prime seven. The final theorem
+is an exact obstruction to **one fixed inverse route** with the proposed
+power indexing; it does not quantify over all native Hecke candidates.
+
+Stage 31 proves `transverse_core_wedge_tangent`,
+`transverse_matter_area_adjoint`,
+`transverse_chi_area_adjoint`,
+`transverse_psi_area_adjoint`, and
+`occupied_psi_middle_area_adjoint_zero` directly from the native wedge
+and area adjoint. These are local first-order channel identities, not a
+formalized derivative of the full infinite-lattice update. All printed
+axiom sets for Stages 30–31 contain only `propext`, `Classical.choice`,
+and `Quot.sound`. `scripts/check_chi_dressed_sector.py` and
+`scripts/check_radial_tangent_modes.py` are finite periodic-box numerical
+controls; their eigenspaces are not a Lean-proved occupied Dirac fiber.

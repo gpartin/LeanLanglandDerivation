@@ -67,3 +67,12 @@ the operator's eigenvalue is `-1`; at a second good prime, require its
 on the existing bare covers cannot do this. No route currently proves a
 native Hecke operator, a Langlands correspondence from the action, or a
 physical electron identification.
+
+The subsequent [chi-supported gate](CHI_SUPPORTED_SPIN_GATE.md) makes the
+two-prime test exact: Stage 30 counts `a₇=0` and proves that no single
+inverse route indexed by powers can simultaneously give `a₂=-1` and
+`a₇=0`, for **any** nonzero route eigenvalue. Stage 31 identifies the
+native transverse chi/matter channels; finite-box rotating-core
+calculations find localized linear modes but not an eight-component
+Dirac embedding. The best surviving candidate must use genuinely
+distinct prime-dependent paths on a proved common state space.

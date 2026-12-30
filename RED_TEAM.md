@@ -245,3 +245,23 @@ acting on the spectral curve's cohomology. The tested `p=2` arithmetic
 trace belongs to the small Jacobian, not to a possibly bad affine
 quartic model at two. See `SPIN_HECKE_TEN_ROUTE_SCREEN.md` for all ten
 candidate statuses and the decisive next gate.
+
+Stages 30–31 test that gate without selecting a prime-dependent angle.
+The small Jacobian has `a₂=-1` and `a₇=0` by independent exact finite
+point counts. Lean proves no nonzero complex `z` can satisfy both via
+the single-route power rule `z^p+z^(-p)`. This applies on any one
+simultaneous eigenmode of that proposed family, including a mode whose
+phase is recalibrated using chi. It does **not** exclude separate
+action-derived `U_p` or correspondences with multiple branches.
+
+Stage 31 proves the local transverse wedge and area-adjoint channel
+identities. The complete radial and rotating-frame spectral tests are
+numerical: they show a large chi-supported transverse component block
+and several localized unit-modulus Floquet modes in periodic boxes of
+sides 8 and 12. These eigenmodes are selected after diagonalization;
+their existence is not a Lean theorem or a canonical cubical spinor
+embedding. The simple four-real-dimensional force-mode span leaks under
+the rotating frame by about `0.0021` on both boxes. A frequency-resolved
+chi dressing cancels the chi eigen-equation residual but leaves matter
+defects around `16` and `21`. Claiming an invariant eight-component
+electron or a native Hecke action from these numbers would be premature.

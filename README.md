@@ -187,6 +187,13 @@ checks the small Jacobian's `a₂=-1`. See the
 [ten-route screen](SPIN_HECKE_TEN_ROUTE_SCREEN.md) for the surviving
 chi-dressed hypothesis and limits.
 
+Stages 30–31 test that hypothesis against two good-prime traces and the
+localized core. Lean proves that no single inverse route reused as
+`T_p=U^p+U^(-p)` can match both `a₂=-1` and `a₇=0`, and proves the exact
+transverse chi/matter channel algebra. Finite-box linearization finds
+localized rotating-core modes, but no small invariant cubical spinor
+sector or prime-indexed action. See [CHI_SUPPORTED_SPIN_GATE.md](CHI_SUPPORTED_SPIN_GATE.md).
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;
