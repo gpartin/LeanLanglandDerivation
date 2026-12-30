@@ -163,3 +163,15 @@ The full owner build through Stage 18 completed 7,607 jobs with the
 pinned shared environment. Its printed endpoint axiom audits contain
 only `propext`, `Classical.choice`, and `Quot.sound`. The Lean source
 scan again found no `sorry` or custom `axiom`.
+
+Stage 19 reconstructs the ideal divisor-clock phase-return arithmetic as a
+control inspired by `LeanCubicalZetaDerivation`. The statements
+`divisor_clock_return_iff`, `divisor_readout_composition`,
+`divisor_readout_coprime_product`, `divisor_readout_idempotent`, and
+`divisor_readout_no_hecke_square` are proved in Lean. Printed axioms are
+only `propext`, `Classical.choice`, and `Quot.sound`. The clock period and
+readout are prepared definitions, not derived symmetries of the C19Core
+action. See `CLOCK_BRIDGE.md` for source and scope details.
+The full owner build through Stage 19 completed 7,609 jobs with pinned
+C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` and the shared
+environment. A Lean source scan found no `sorry`, `admit`, or custom `axiom`.

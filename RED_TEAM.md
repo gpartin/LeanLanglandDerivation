@@ -38,6 +38,14 @@
    scalar-return term on the full native lattice. A chosen planar slice
    has the right index arithmetic, but neither its selection nor the
    required signed path composition follows from the action here.
+9. Prepared wave multiplication and divisor-clock arithmetic are real
+   computational leads, but selecting operands or candidate divisors is an
+   engineered input. The decoded clock-return operators are idempotent.
+   Stage 19 proves that their coprime multiplication does not extend to the
+   weight-two prime-square Hecke relation. The older computational-universe
+   bit-adder simulator uses different governing equations from this pinned
+   C19Core action. The CubicalZeta graph critical line concerns a finite
+   graph zeta, not the classical Riemann zeta zeros.
 
 The modular identification is externally known for Cremona 15a8 / LMFDB
 15.a7 and newform 15.2.a.a; it is not proved in Lean. The strongest next

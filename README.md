@@ -90,6 +90,14 @@ the weight-two prime-square Hecke correction. The same covering failure
 occurs for an ordinary nearest-neighbor stencil, so this is a scoped
 obstruction to these candidates, not a C19-specific Langlands mechanism.
 
+Stage 19 tests the arithmetic lead from the on-disk C19 calculator and
+CubicalZeta divisor-clock work. Lean proves that an ideal clock returns at
+integer count `n` exactly when its prepared period divides `n`. Decoded
+return filters multiply for coprime periods, but each is idempotent and
+the prime-two filter fails the weight-two Hecke square relation. This is
+an exact control on a prepared readout, not a theorem that the pinned
+action generates prime-indexed operators. See [CLOCK_BRIDGE.md](CLOCK_BRIDGE.md).
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;
