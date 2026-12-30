@@ -1,0 +1,38 @@
+# LeanLanglandDerivation
+
+Investigation of arithmetic curves obtained from the unchanged C19 two-field
+lattice action. The exact weighted 19-point stencil and Fourier symbol come
+from C19Core. The algebraic curve is a *prepared spectral level*; this project
+does not claim that native evolution selects that level or produces a Langlands
+correspondence.
+
+The first Lean stage proves the planar algebraic level equation on the nonzero
+complex torus, its quarter-wave specialization, quartic factorization and
+binary-quartic invariants, and the quadratic-in-`y` discriminant factor for
+the full planar family. See [DERIVATION.md](DERIVATION.md) for equations and
+[RED_TEAM.md](RED_TEAM.md) for gaps.
+
+The second stage proves a modulo-eight obstruction to primitive projective
+points. Standard local arithmetic then rules out a rational point on the
+spectral curve, so it cannot be identified over `ℚ` with its proposed
+Jacobian. Formalizing the general Jacobian theorem and the modular-form
+identification remain open.
+
+Stage 3 verifies an explicit quartic-to-elliptic covering formula and the
+change to a small integral Weierstrass equation. Applying the established
+binary-quartic Jacobian theorem identifies the companion curve
+mathematically. The general geometric theorem itself is not formalized here;
+the modular identification uses established external results. The small Jacobian model's
+discriminant and finite bad-prime counts are recorded in the derivation.
+
+Stages 4–7 give a nearest-neighbor control with the same Jacobian, a stronger
+modulo-16 obstruction for the C19 quartic, distinct discriminant patterns for
+the two planar spectral families, and a counterexample to literal Fourier
+squaring as a level-preserving operator. The shared Jacobian is therefore not
+specific to C19. No native Hecke action or Langlands mechanism has been proved.
+
+Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
+eta-product checks through prime 199. This is evidence, not a theorem about
+all primes. The pinned C19Core stencil and local Lean stage have compiled;
+public repository publication is pending. See [AUDIT.md](AUDIT.md) for precise
+status.

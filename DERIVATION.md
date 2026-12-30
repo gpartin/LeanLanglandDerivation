@@ -1,0 +1,200 @@
+# Exact stencil to arithmetic curve
+
+C19Core pin: `49a92eebe11889fa9c152906d7bf5aa3e10b93ff`; Lean 4.36.0;
+Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` through C19Workspace.
+The six face offsets have weight 2 and the twelve edge offsets have weight 1.
+The exact native transport symbol is the weighted sum of squared differences
+of lattice characters. Pairing opposite offsets and using cosine addition
+gives
+
+`λ = 48 − 8(cx+cy+cz) − 8(cx cy+cx cz+cy cz)`.
+
+On `kz=0`, this is `40 − 16(cx+cy) − 8 cx cy`. The deliberately prepared
+`kx=ky=π/2` mode has `cx=cy=0`, hence `λ=40` and `19²+λ=401`.
+The exact sum-to-cosine identity is proved from the finite 18-offset
+C19Core symbol in `native_symbol_cartesian`. This proof follows the already
+published `LeanLorentz.transport_cartesian` pattern at commit
+`cac88cf1bc98873871b50d9416b58c112087788f`; it is reused mathematics,
+not an independently discovered correspondence.
+
+For nonzero complex `x,y`, put `cx=(x+x⁻¹)/2`, `cy=(y+y⁻¹)/2`.
+Algebraic rearrangement gives the level family
+
+`(x²+4x+1)(y²+4y+1)=(36−λ/2)xy`.
+
+At `λ=40`, the right coefficient is 16. This equation is valid on the
+complex torus; its physical momenta lie on the unit-circle real locus. The
+closure in `P¹×P¹` adds points and is not itself a new physical state.
+
+As a quadratic in `y`, the level-40 equation has discriminant
+`4(3x⁴−8x³−10x²−8x+3)`. The quartic factors as
+`(x²−4x+1)(3x²+4x+3)`. Direct invariant arithmetic gives `I=16`,
+`J=−20608`, and `4I³−J²=−424673280 ≠ 0`. The proposed short
+Weierstrass equation is `Y²=X³−432X+556416`; its verified `j` candidate
+is `−1/15`. The rational map from the affine spectral equation to the
+quartic and its inverse away from the stated denominator are now Lean
+theorems. Smooth compactification and identification of the **Jacobian**
+remain open.
+
+For the family put `t=36−λ/2`. Its quadratic-in-`y` discriminant factors as
+`(−tx+2x²+8x+2)(−tx+6x²+24x+6)`.
+Independent symbolic calculation of its discriminant in `x` yields
+`256 t⁴(t−36)(t−12)²(t−4)`. Thus `λ=0,48,64,72` are candidate
+exceptional levels. Lean proves the invariant-discriminant factorization
+below; full projective fiber classification is still open here.
+
+The expanded family quartic has coefficients `(12,96−8t,
+t²−32t+216,96−8t,12)`. Its binary-quartic invariants are
+`I=t⁴−64t³+1264t²−9216t+20736` and
+`J=−2(t²−32t+144)(t⁴−64t³+1240t²−9216t+20736)`.
+Lean proves these polynomial identities. The corresponding
+`4I³−J²=6912 t⁴(t−36)(t−12)²(t−4)` is now proved in Lean as
+`c19_family_invariant_discriminant`. Full geometric classification of the
+exceptional fibers remains outside Lean here.
+
+As a control, a face-only stencil with the same face weights has symbol
+`4((1−cx)+(1−cy)+(1−cz))`, bounded above by 24 on real momenta; it cannot
+reach the native `λ=40` level. This fixed-normalization comparison does not
+show that genus-one dispersion curves are unique to C19. Comparable levels
+and alternative stencils still require investigation.
+
+## Local obstruction to identifying the curve with its Jacobian
+
+The bihomogeneous closure in `P¹×P¹` is
+`(X²+4XZ+Z²)(Y²+4YW+W²)=16XYZW`.
+Each projective coordinate pair over `ℚ₂` can be scaled to integral
+coordinates with at least one odd entry. Its quadratic factor modulo eight
+is then one of `1`, `5`, or `6`. None of their pairwise products is zero
+modulo eight; the right side is zero. Lean checks the finite residue statement
+in `no_primitive_projective_solution_mod8`. The step from `ℚ₂` coordinates
+to primitive residues is explained here but not yet formalized in Lean.
+
+Thus the projective curve has no `ℚ₂` point and no `ℚ` point. It cannot be
+isomorphic over `ℚ` to its Jacobian, which has a rational identity point.
+The candidate Jacobian equation may still be correct: a genus-one torsor can
+have the same good-prime point counts as its Jacobian without a rational point.
+
+## The companion curve
+
+For the lattice-derived quartic `v²=f(x)`, the verified invariants are
+`I=16`, `J=−20608`, with `4I³−J²=−424673280 ≠ 0`.
+The [binary-quartic Jacobian theorem](https://intlpress.com/site/pub/files/_fulltext/journals/cjm/2016/0004/0001/CJM-2016-0004-0001-a001.pdf#page=37)
+then assigns the smooth projective quartic curve a genus-one structure and
+the Jacobian
+
+`E: Y²=X³−27IX−27J = X³−432X+556416`.
+
+This applies even though the curve has no rational point. Its smooth
+projective model is birational to the spectral curve by the Lean-verified
+affine maps; uniqueness of the smooth projective model is classical algebraic
+geometry. These general geometric theorems are **applied**, not proved in
+our Lean library. The particular invariant values and nonzero discriminant
+are checked locally.
+
+As an independent concrete check, Stage 3 defines the quartic Hessian
+`H=16(27x⁴+56x³−26x²+56x+27)` and sextic covariant
+`G=2048(x²−1)(x⁴+x³+6x²+x+1)`. Lean proves the covariant identity
+`H³−768Hf²+1318912f³=27G²`. It also verifies that, for `v≠0`,
+
+`X=3H/(4v²),  Y=27G/(8v³)`
+
+satisfy `E` whenever `v²=f(x)`. The [classical covering-map theorem](https://ntrg.math.unideb.hu/Cremona2024Talk.pdf#page=49)
+identifies its projective extension as a degree-four map, the usual
+2-covering. The local Lean statement proves the affine point equation,
+not degree, extension across `v=0`, or an isomorphism of curves.
+
+Lean also verifies the invertible change of affine Weierstrass coordinates
+`X=144u+60`, `Y=864(2w+u+1)` between `E` and
+`w²+uw+w=u³+u²`. This identifies two equations for the **Jacobian**;
+it does not identify the spectral curve with either one.
+
+Because the spectral curve fails locally at 2, it is not a locally soluble
+member of the Tate–Shafarevich group. Good-prime count agreement alone
+cannot establish local solubility or the bad-prime Euler factors.
+
+## Point counts and local factors
+
+At a prime where the spectral curve and its Jacobian have smooth proper
+reduction, the reduced genus-one curve is a torsor under its Jacobian.
+[Lang's theorem over finite fields](https://math.mit.edu/~poonen/papers/Qpoints.pdf#page=171)
+gives that torsor a finite-field point. Choosing it identifies the two
+curves over that finite field, so their **projective** point counts agree
+at every such prime. This is a general theorem applied to this example;
+the Lean library does not formalize Lang's theorem or the smooth models.
+The exact script independently checks 43 primes from 7 through 199 and
+includes the quartic's two possible points at infinity.
+
+For the small integral Jacobian model, the Weierstrass quantities are
+`b₂=5`, `b₄=b₆=b₈=1`, `c₄=1`, and minimal discriminant `Δ=−15`.
+Lean verifies `c₄`, `Δ`, and `j=−1/15` from the displayed formulas.
+The standard discriminant criterion then gives good reduction away from
+3 and 5 and multiplicative reduction at 3 and 5. Exact enumeration on the
+small model gives `a₂=−1`, `a₃=−1`, `a₅=1`, matching the eta series.
+The local factors of the **Jacobian** are therefore
+`(1+3⁻ˢ)⁻¹` and `(1−5⁻ˢ)⁻¹` at 3 and 5, respectively.
+These local-reduction deductions are classical arithmetic, not Lean
+theorems here. The spectral curve's particular quartic model also has
+bad behavior at 2; do not equate the reduction of that model with the
+Jacobian's good reduction at 2.
+
+The small equation is [LMFDB 15.a7 / Cremona 15a8](https://www.lmfdb.org/EllipticCurve/Q/15/a/7),
+whose established weight-2 newform is [15.2.a.a](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/15/2/a/a/),
+the eta product `η(τ)η(3τ)η(5τ)η(15τ)`. Together with classical
+elliptic-curve modularity, the binary-quartic Jacobian theorem, and Lang's
+finite-field theorem, this gives the mathematical all-good-prime
+identification. These inputs are external mathematics, not Lean proofs or
+structures derived from the action. The
+[nearest-neighbor Mahler-measure paper](https://arxiv.org/abs/1102.1153)
+independently connects its Laurent polynomial with the conductor-15 curve.
+
+## Nearest-neighbor specificity control
+
+The ordinary square nearest-neighbor symbol is
+`λ=8−2(u+u⁻¹+v+v⁻¹)`. At the prepared momentum `(π/2,2π/3)`
+it equals 10. The level equation is `1+u+u⁻¹+v+v⁻¹=0`.
+Multiplication by `uv` on the nonzero torus gives
+`P(u,v)=u²v+uv²+u+v+uv=0`. Set `X=−uv`, `Y=(X−1)u`.
+Lean proves the exact identity
+
+`Y²+XY−X(X−1)² = u(uv+1)P(u,v)`.
+
+Consequently `Y²+XY=X(X−1)²`; with `x=X−1`, `y=Y` this is
+`y²+xy+y=x³+x²`. On `X≠0,1` and `Y≠0`, Lean verifies the inverse
+`u=Y/(X−1)`, `v=−X(X−1)/Y` and its Laurent equation. This is a
+birational correspondence on explicit opens. The elliptic curve has a
+rational boundary point `(X,Y)=(0,0)`, unlike the selected C19 curve,
+which has no `ℚ₂` point. They are different curves over `ℚ` despite
+the classical identification of the same Jacobian.
+
+For the nearest-neighbor family `P_c=u²v+uv²+u+v−cuv`, where
+`c=(8−λ)/2`, the quartic factors as
+`(u²−(c+2)u+1)(u²−(c−2)u+1)`.
+Lean proves `I=c⁴−16c²+16`,
+`J=−2(c²−8)(c⁴−16c²−8)`, and
+`4I³−J²=6912c²(c−4)(c+4)`. C19's corresponding factor pattern is
+`t⁴(t−36)(t−12)²(t−4)`. At the selected C19 level `t=16`,
+the quadratic-in-`y` discriminant is four times the original quartic;
+its invariants are 256 and 4096 times the nearest-neighbor selected
+quartic's invariants. These scale to the same Jacobian. The C19
+**algebraic** level `λ=46` also contains rational `(x,y)=(2,−1)`;
+this point is outside the physical unit torus. Thus the no-point
+obstruction at level 40 is not forced by the stencil alone.
+
+## Quartic local check
+
+For `q(x,z)=3x⁴−8x³z−10x²z²−8xz³+3z⁴`, modulus eight alone
+admits the primitive square solution `(x,z,v)=(1,1,2)`.
+Modulo 16 every primitive `(x,z)` gives `q` in `{3,11,12}`;
+squares lie in `{0,1,4,9}`. Stage 5 proves both finite residue
+statements and the signed-coefficient reduction modulo 16. Primitive
+scaling of hypothetical `ℚ₂` coordinates rules out a local point on
+this quartic as well. That local-field scaling remains mathematical
+reasoning, not a Lean theorem.
+
+## Native operator test
+
+Literal Fourier-character squaring takes `(i,i)` from level 40 to
+`(-1,-1)` on level 64. Stage 6 proves this is not a level-40
+endomorphism. It excludes one obvious rescaling proposal, not all
+correspondences. No independent prime-indexed operators or Hecke
+relations have been derived from the unchanged action.
