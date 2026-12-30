@@ -18,7 +18,7 @@ from the construction, not be assigned to a return path afterward.
 | 3. Chi memory and delayed feedback | Stages 20–21 prove the first chi face response and spatial two-bond return. Stage 22 proves the full two-step prepared source response, isolating `144h⁴x` and retaining the evolved chi/psi force. | Obtain a natural prime-indexed operation whose return varies as `p` and respects the coupled evolution. Open. |
 | 4. Coherent divisor clocks | Stage 19 proves prepared period-divisibility returns. Their decoded filters are idempotent and the prime-two filter fails the Hecke square. | An action-derived coherent operation richer than the prepared Boolean readout. The tested candidate fails. |
 | 5. Wave multiplication with chi conversion | Stage 20 proves `Ψ_next(receiver,0) = -4h²xy/19` for explicit native inputs. Fourier characters multiply by adding momenta, but the prepared quarter-mode product moves level 40 to 64. | A repeatable, level-preserving, prime-indexed operation with chi feedback. Raw product fails. |
-| 6. Face circulation and Dirac bits | Stage 8 counts planar versus full-rank directions. The separate Dirac proof gives the spin-1/2 turn; Stage 23 proves repeated turns only carry even/odd signs, fail the prime-two Hecke square, and ± signs cannot fix the three bare index-two covers. | Derive a chi-supported two-dimensional spinor state space and new prime-indexed transfers from the action. The tested turn and signed-cover candidates fail; the broader route is open. |
+| 6. Face circulation and Dirac bits | Stage 8 counts planar versus full-rank directions. Stage 23 proves that **single repeated turns** and signed bare covers fail. Stage 29 proves that a **sum of inverse spin routes** has the exact algebraic `+2I` return, which Stage 23 did not test. The full-turn sum's eigenvalue `-2` misses the lattice-derived curve's `a₂=-1`. | Derive a native inverse-route sum on an invariant chi-supported spinor sector, with a naturally selected angle and prime family. |
 | 7. Primitive closed paths / graph zeta | The separate CubicalZeta work has a graph return determinant and graph-zeta zeros. It is a finite graph identity; no action-derived transfer to the chosen elliptic curve or classical zeta is established. | Native path weights and a Frobenius/Hecke correspondence with curve point counts. Open. |
 | 8. Periodic chi backgrounds | Stages 11–17 give one exact occupied homogeneous history and a finite-slab interface candidate. No periodic prime family is derived. | Solve the coupled native equations for a natural family, show its transfer maps preserve a common space and obey the prime recurrence. Open. |
 | 9. Localized excitation family | The interface calculations probe concentration, but not stable localized particles or a prime-indexed family. | Existence, stability, native indexing and operator composition all remain open. |
@@ -48,6 +48,12 @@ levels cannot establish a stable surface Dirac branch.
 **Explicit failed simple candidates:** the bare coverings (1), divisor-readout
 filters (4), raw wave product (5), direct Fourier refinement (within 6/10),
 and single-axis translations indexed by distance (11).
+
+Stage 29 strengthens the bare-cover result: **even arbitrary fixed complex
+spin weights** on its three index-two branches fail to commute with native
+transport on the prepared physical level. Its separate inverse-pair theorem
+shows why spin is nevertheless a live lead when the routes themselves are
+derived and dressed. See [the ten-route screen](SPIN_HECKE_TEN_ROUTE_SCREEN.md).
 These failures are scoped to the stated preparations and operators.
 
 Stage 28 is the strongest exact dynamics-symmetry test so far: unlike bare

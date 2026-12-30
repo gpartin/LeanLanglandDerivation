@@ -18,6 +18,7 @@ not a Lean theorem.
 the affine covering map's target equation, and the explicit Weierstrass
 coordinate equivalence. These declarations likewise depend only on
 `propext`, `Classical.choice`, and `Quot.sound`.
+
 The small-model `c₄`, discriminant and short-model `j` are checked by
 integer/rational arithmetic. Local reduction type, Lang's theorem and
 the full newform identification are not formalized in this project.
@@ -324,3 +325,23 @@ integer distance, with a finitely supported point matter field as witness.
 No claim is made about all translation combinations, dressed operators,
 or a modular correspondence. All printed axiom sets contain only
 `propext`, `Classical.choice`, and `Quot.sound`.
+
+Stage 29 proves `inverse_pair_two_returns`,
+`cover_commutator_at_one_neg_one`,
+`cover_commutator_at_neg_one_one`,
+`fixed_weight_covers_transport_only_if_zero`,
+`opposite_quarter_cover_commutator`,
+`third_selected_cover_commutator`,
+`selected_level_fixed_cover_weights_vanish`,
+`selected_level_no_fixed_cover_weights`,
+`small_curve_two_affine_count`, and `small_curve_two_trace`.
+The inverse-pair identity is abstract linear algebra; this repository
+does **not** import the separate Dirac rotor theorem or construct a native
+prime-indexed operation. The fixed-weight no-go uses the exact pinned C19
+transport symbol and three physical unit-torus witnesses on level 40.
+It excludes constant complex branch weights on the three specified bare
+index-two covers, not chi-dependent or structurally different covers.
+The prime-two point count is for the small Jacobian model, not the
+possibly bad affine quartic model at two. All printed axiom sets contain
+only `propext`, `Classical.choice`, and `Quot.sound`. The independent
+exact-fraction check is `scripts/check_spin_route_screen.py`.

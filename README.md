@@ -179,6 +179,14 @@ fail the coprime composition and prime-square return rules of weight-two
 Hecke operators. This rules out that specific candidate, not all possible
 native correspondences. See [MECHANISM_SCREEN.md](MECHANISM_SCREEN.md).
 
+Stage 29 revisits spin as a return mechanism. Lean proves that two inverse
+linear routes generate the algebraic `+2I` correction, then proves that
+no fixed complex spin weights on the three bare index-two covers commute
+with native transport even on the physical selected level. It also
+checks the small Jacobian's `a₂=-1`. See the
+[ten-route screen](SPIN_HECKE_TEN_ROUTE_SCREEN.md) for the surviving
+chi-dressed hypothesis and limits.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

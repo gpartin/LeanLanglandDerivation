@@ -222,3 +222,26 @@ term whose pairing with the pre-existing area difference enters the
 interface Hessian. Any full-mode calculation that keeps only the square
 of the first wedge variation would miss that term. Stage 17 records the
 required algebra, but does not classify the full operator.
+
+Stage 29 corrects the possible overreading of Stage 23. The failed
+repeated-full-turn assignment did **not** test a sum of inverse routes.
+Lean now proves `(U+V)²=U²+V²+2I` for inverse linear maps; the separate
+Dirac rotor supplies an inverse pair on its free cubical fiber. This is
+real progress on the algebraic return mechanism, but it is generic to
+inverse pairs and not yet an action-derived Hecke operator. The native
+full `2π` turn gives the two-route eigenvalue `-2`, whereas the small
+Jacobian has `a₂=-1`, independently counted in Lean. Neither the angle
+nor a prime-indexed family may be fitted to bridge that mismatch.
+
+The new fixed-weight cover obstruction uses only three physical points
+of the prepared level-40 torus. Their exact commutator matrix has
+determinant `-10240/3`, so no nonzero constant complex coefficients on
+the three **bare** determinant-two cover branches can commute with the
+native transport multiplier even there. The Lean hypothesis tests the
+commutator on the constant torus function, which is a necessary test for
+full operator commutation. It does not exclude a newly derived
+chi-dependent operator, a different state space, or a correspondence
+acting on the spectral curve's cohomology. The tested `p=2` arithmetic
+trace belongs to the small Jacobian, not to a possibly bad affine
+quartic model at two. See `SPIN_HECKE_TEN_ROUTE_SCREEN.md` for all ten
+candidate statuses and the decisive next gate.
