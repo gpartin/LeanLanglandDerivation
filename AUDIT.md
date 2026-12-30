@@ -102,3 +102,19 @@ Lean. Point counts through 199 are exact finite computations only.
 The labels are precise: Cremona **15a8** is LMFDB curve **15.a7**, whose
 associated weight-2 newform is **15.2.a.a**. This identification is
 externally established; we do not derive it from native dynamics.
+Stages 11–13 use the pinned `C19Core.Extensions.InfiniteDynamics` native
+gradients and centered step. Lean proves `native_layer_laplacian`,
+`occupied_layer_matter_gradient`, `occupied_layer_chi_gradient`,
+`occupied_rotation_is_native_step`, `occupied_rotation_freely_evolves`,
+`occupied_rotation_chi_clock`, `occupied_quadratures_split`,
+`rotating_layer_matter_force`, `rotating_layer_chi_force`,
+`rotating_profile_native_forces`, `rotating_profile_freely_evolves`, and
+`rotating_profile_chi_clock`. The last two assume
+`RotatingProfileEquations`, explicitly the coupled recurrence at every
+integer layer; no interface existence or surface mode is assumed as a
+theorem. `occupied_quadratures_split` is an on-site response only, not a
+full tangent spectrum. The finite-slab script is numerical evidence only.
+The owner build completed 7,597 jobs using C19Core commit
+`49a92eebe11889fa9c152906d7bf5aa3e10b93ff`. Printed Stage 11–13
+endpoint audits contain only `propext`, `Classical.choice`, and
+`Quot.sound`. A source scan found no `sorry` or custom `axiom`.

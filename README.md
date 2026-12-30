@@ -53,6 +53,17 @@ The free 3D Dirac equation is already derived from the substrate-action
 tangent in LeanDiracDerivation. This project tests the additional interface
 conditions needed for a confined 2D mode; it does not rederive that theorem.
 
+Stages 11–13 derive the native planar layer forces and prove an exact
+homogeneous **occupied** rotating history: chi is 19/2, matter amplitude is
+513/32, and every centered time step follows the pinned action. Its local chi
+clock is 1/2. Lean also proves the exact rotating-layer force equations and
+that any solution of their coupled spatial recurrence lifts to a native
+time history. A finite-slab numerical search finds a bond-centered sign
+change in chi with small residual and no zero-clock lattice site; run
+`python scripts/search_rotating_interface.py`. This is a candidate only.
+An infinite interface, a normalizable 2D Dirac mode, and the extension of
+the existing zero-matter Dirac theorem to that mode remain unproved.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

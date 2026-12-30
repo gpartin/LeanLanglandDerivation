@@ -77,3 +77,22 @@ action-supported nonuniform interface and deriving its bound 2D mode.
 The fixed-texture calculation does not establish that its background
 solves the current χ equation; stability and dynamics must be checked
 before interpreting the quadratic form as a physical surface spectrum.
+Stages 11–13 remove one background shortcut but do not establish a 2D
+electron. The homogeneous occupied rotating solution is an exact solution
+of the pinned native update, yet has no surface. The coupled rotating-layer
+recurrence is derived from that update, and Lean proves that any exact
+solution lifts back to native dynamics. An actual nonconstant infinite
+solution has not been constructed. The finite-slab root search fixes a far
+boundary and is not a proof; its residual may be small even if a desired
+infinite continuation is absent or unstable. In particular, comparing 24
+and 48 layers is only a convergence diagnostic.
+
+The existing free Dirac theorem is around uniform zero matter. At occupied
+amplitude, amplitude and phase already have different on-site quadratic
+responses, and chi perturbations also couple to matter. Therefore its
+factorization does not establish a surface Dirac equation here. Required
+next gates: prove or disprove an infinite coupled interface (with nonzero
+chi clock at sampled sites), derive the full time-dependent coupled tangent,
+then prove a normalizable transverse mode and its two-dimensional in-plane
+Dirac law. Translation uniformity in the plane by itself does not confer
+localization or a physical projection into the 3D lattice.

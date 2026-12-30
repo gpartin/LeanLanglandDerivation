@@ -315,3 +315,54 @@ satisfy the current coupled field equations and then support a normalizable
 third-direction profile whose in-plane evolution closes.
 An arbitrary fixed texture need not satisfy those equations, so the
 quadratic expansion alone is not a physical interface solution.
+# Occupied planar interface from the pinned native action
+
+Let the normal lattice coordinate be (z\in\mathbb Z), write the axial
+chi component as (r_z\in\mathbb R), and let the transverse matter component
+be (u_z i^n). These are an ansatz, not a claim that an electron has been
+constructed. Define (Dq_z=2q_z-q_{z+1}-q_{z-1}). The exact weighted C19
+Laplacian of a planar profile is (6D), because six units of native weight
+reach each adjacent layer.
+
+From the pinned action's gradients, the rotating-layer forces are
+
+\[
+F_{\psi,z}=\bigl((r_z^2+u_z^2)u_z+\frac{12}{361}r_zD(ru)_z\bigr)i^n,
+\]
+\[
+F_{\chi,z}=\left(u_z^2+\frac{3(r_z^2-361)^5}{19^8}\right)r_z
++\frac{12}{361}u_zD(ru)_z+12Dr_z.
+\]
+
+The action-supported homogeneous occupied solution has
+\(r=19/2\), \(u=513/32\). Its chi force is zero and its matter force is
+\(\omega^2\psi\), with \(\omega^2=355585/1024\). The exact centered
+step \(h=\sqrt{2048/355585}\) advances the phase by multiplication by
+\(i\). Lean proves this at every site and time step, not just as a
+continuum approximation. The existing chi clock reads \(1/2\).
+
+For a possible interface with that bulk frequency, the necessary and
+sufficient *within this planar rotating ansatz* spatial equations are
+\(F_{\psi,z}=\omega^2 u_z i^n\) and \(F_{\chi,z}=0\) for all \(z\).
+`rotating_profile_freely_evolves` proves that any exact profile satisfying
+those equations is a native time history. It does **not** prove that a
+nonconstant infinite profile exists. The local chi clock for such a profile
+is \(|r_z|/19\).
+
+The optional finite-slab search imposes odd chi and even matter symmetry
+about a bond, \(r_0=-r_1\), \(u_0=u_1\), with far boundary
+\((r,u)=(19/2,513/32)\). It finds a candidate with
+\(r_1\approx9.03447588\), \(u_1\approx16.13448404\), and residual
+about \(5.1\times10^{-12}\) on 24 and 48 positive layers. These
+floating-point results are leads, not an infinite-lattice existence or
+stability proof. The sign change occurs across a bond, so the sampled chi
+clock need not vanish.
+
+At nonzero matter amplitude, the action's on-site symmetric second
+differences for amplitude and phase fluctuations differ by
+\(2a^2\epsilon^2\). `occupied_quadratures_split` proves this exactly.
+Thus the already-proved uniform zero-matter free Dirac tangent in
+LeanDiracDerivation cannot be directly reused for this occupied interface.
+The missing step is an exact coupled linearization about a proved interface,
+followed by a normalizable transverse eigenmode and its in-plane Dirac
+dynamics with chi-calibrated time and distance.
