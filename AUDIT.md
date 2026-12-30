@@ -45,9 +45,21 @@ obstruction and Jacobian covering stage, the full `LeanLanglandDerivation`
 library build completed successfully (7,555 Lake jobs). The local path manifest is a build
 adapter and is not committed; CI resolves the pinned Git dependency normally.
 
+Stages 4–7 prove the nearest-neighbor Laurent-to-elliptic map and inverse
+on a specified open set, the quartic modulus-16 obstruction, the distinct
+family invariant-discriminant factorizations, and failure of character
+squaring to preserve level 40. The general projective-geometry conclusions
+remain classical deductions, not formal Lean theorems.
+The full project build completed at 7,563 jobs with the pinned shared
+environment. Printed audits of all new stage endpoints contained only
+`propext`, `Classical.choice`, and `Quot.sound`. The exact count script
+again matched 43 good primes through 199 and the recorded small-prime
+coefficients; these checks are finite evidence.
+
 The generic elliptic-curve modularity theorem and the eta-product identity
 have **not** been applied in a formal proof. The classical binary-quartic
 Jacobian theorem is used in the mathematical derivation, not formalized in
-Lean. Point counts through 199 are exact finite
-computations only. The informal label “15a8” is ambiguous across Cremona and
-LMFDB numbering; the equation and `j=−1/15` are the unambiguous targets.
+Lean. Point counts through 199 are exact finite computations only.
+The labels are precise: Cremona **15a8** is LMFDB curve **15.a7**, whose
+associated weight-2 newform is **15.2.a.a**. This identification is
+externally established; we do not derive it from native dynamics.

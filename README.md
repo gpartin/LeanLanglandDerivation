@@ -22,8 +22,14 @@ Stage 3 verifies an explicit quartic-to-elliptic covering formula and the
 change to a small integral Weierstrass equation. Applying the established
 binary-quartic Jacobian theorem identifies the companion curve
 mathematically. The general geometric theorem itself is not formalized here;
-the modular identification remains open. The small Jacobian model's
+the modular identification uses established external results. The small Jacobian model's
 discriminant and finite bad-prime counts are recorded in the derivation.
+
+Stages 4–7 give a nearest-neighbor control with the same Jacobian, a stronger
+modulo-16 obstruction for the C19 quartic, distinct discriminant patterns for
+the two planar spectral families, and a counterexample to literal Fourier
+squaring as a level-preserving operator. The shared Jacobian is therefore not
+specific to C19. No native Hecke action or Langlands mechanism has been proved.
 
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about

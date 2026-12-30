@@ -40,17 +40,17 @@ For the family put `t=36−λ/2`. Its quadratic-in-`y` discriminant factors as
 `(−tx+2x²+8x+2)(−tx+6x²+24x+6)`.
 Independent symbolic calculation of its discriminant in `x` yields
 `256 t⁴(t−36)(t−12)²(t−4)`. Thus `λ=0,48,64,72` are candidate
-exceptional levels. The family discriminant formula and fiber classification
-remain to be formalized; the Lean theorem currently proves the elementary
-factorization and roots of the displayed polynomial.
+exceptional levels. Lean proves the invariant-discriminant factorization
+below; full projective fiber classification is still open here.
 
 The expanded family quartic has coefficients `(12,96−8t,
 t²−32t+216,96−8t,12)`. Its binary-quartic invariants are
 `I=t⁴−64t³+1264t²−9216t+20736` and
 `J=−2(t²−32t+144)(t⁴−64t³+1240t²−9216t+20736)`.
 Lean proves these polynomial identities. The corresponding
-`4I³−J²=6912 t⁴(t−36)(t−12)²(t−4)` was computed independently;
-it is not yet a Lean theorem.
+`4I³−J²=6912 t⁴(t−36)(t−12)²(t−4)` is now proved in Lean as
+`c19_family_invariant_discriminant`. Full geometric classification of the
+exceptional fibers remains outside Lean here.
 
 As a control, a face-only stencil with the same face weights has symbol
 `4((1−cx)+(1−cy)+(1−cz))`, bounded above by 24 on real momenta; it cannot
@@ -137,8 +137,64 @@ theorems here. The spectral curve's particular quartic model also has
 bad behavior at 2; do not equate the reduction of that model with the
 Jacobian's good reduction at 2.
 
-Equality with the eta-product L-function at **all** good primes still
-requires an established modularity/unique-newform identification. The
-finite coefficient checks alone do not supply it. The existence of this
-classical modularity correspondence should not be described as a new
-Langlands theorem derived from the action.
+The small equation is [LMFDB 15.a7 / Cremona 15a8](https://www.lmfdb.org/EllipticCurve/Q/15/a/7),
+whose established weight-2 newform is [15.2.a.a](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/15/2/a/a/),
+the eta product `η(τ)η(3τ)η(5τ)η(15τ)`. Together with classical
+elliptic-curve modularity, the binary-quartic Jacobian theorem, and Lang's
+finite-field theorem, this gives the mathematical all-good-prime
+identification. These inputs are external mathematics, not Lean proofs or
+structures derived from the action. The
+[nearest-neighbor Mahler-measure paper](https://arxiv.org/abs/1102.1153)
+independently connects its Laurent polynomial with the conductor-15 curve.
+
+## Nearest-neighbor specificity control
+
+The ordinary square nearest-neighbor symbol is
+`λ=8−2(u+u⁻¹+v+v⁻¹)`. At the prepared momentum `(π/2,2π/3)`
+it equals 10. The level equation is `1+u+u⁻¹+v+v⁻¹=0`.
+Multiplication by `uv` on the nonzero torus gives
+`P(u,v)=u²v+uv²+u+v+uv=0`. Set `X=−uv`, `Y=(X−1)u`.
+Lean proves the exact identity
+
+`Y²+XY−X(X−1)² = u(uv+1)P(u,v)`.
+
+Consequently `Y²+XY=X(X−1)²`; with `x=X−1`, `y=Y` this is
+`y²+xy+y=x³+x²`. On `X≠0,1` and `Y≠0`, Lean verifies the inverse
+`u=Y/(X−1)`, `v=−X(X−1)/Y` and its Laurent equation. This is a
+birational correspondence on explicit opens. The elliptic curve has a
+rational boundary point `(X,Y)=(0,0)`, unlike the selected C19 curve,
+which has no `ℚ₂` point. They are different curves over `ℚ` despite
+the classical identification of the same Jacobian.
+
+For the nearest-neighbor family `P_c=u²v+uv²+u+v−cuv`, where
+`c=(8−λ)/2`, the quartic factors as
+`(u²−(c+2)u+1)(u²−(c−2)u+1)`.
+Lean proves `I=c⁴−16c²+16`,
+`J=−2(c²−8)(c⁴−16c²−8)`, and
+`4I³−J²=6912c²(c−4)(c+4)`. C19's corresponding factor pattern is
+`t⁴(t−36)(t−12)²(t−4)`. At the selected C19 level `t=16`,
+the quadratic-in-`y` discriminant is four times the original quartic;
+its invariants are 256 and 4096 times the nearest-neighbor selected
+quartic's invariants. These scale to the same Jacobian. The C19
+**algebraic** level `λ=46` also contains rational `(x,y)=(2,−1)`;
+this point is outside the physical unit torus. Thus the no-point
+obstruction at level 40 is not forced by the stencil alone.
+
+## Quartic local check
+
+For `q(x,z)=3x⁴−8x³z−10x²z²−8xz³+3z⁴`, modulus eight alone
+admits the primitive square solution `(x,z,v)=(1,1,2)`.
+Modulo 16 every primitive `(x,z)` gives `q` in `{3,11,12}`;
+squares lie in `{0,1,4,9}`. Stage 5 proves both finite residue
+statements and the signed-coefficient reduction modulo 16. Primitive
+scaling of hypothetical `ℚ₂` coordinates rules out a local point on
+this quartic as well. That local-field scaling remains mathematical
+reasoning, not a Lean theorem.
+
+## Native operator test
+
+Literal Fourier-character squaring takes `(i,i)` from level 40 to
+`(-1,-1)` on level 64. Stage 6 proves this is not a level-40
+endomorphism. It excludes one obvious rescaling proposal, not all
+correspondences. No independent prime-indexed operators or Hecke
+relations have been derived from the unchanged action.

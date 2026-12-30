@@ -18,15 +18,21 @@
    The small model yields multiplicative factors at 3 and 5. Equality with
    the specific eta-product L-function still needs its modular-form
    identification; finite coefficient matches cannot replace that theorem.
-5. Algebraic dispersion curves occur for many lattice stencils. A nearest
-   neighbor control and other slices are needed before claiming C19-specific
-   arithmetic behavior.
-6. No native prime-indexed translation/refinement operators satisfying Hecke
-   relations have been found or formalized. Assigning primes after the fact
-   would not answer the emergence question.
+5. A nearest-neighbor square lattice yields the **same Jacobian** at another
+   prepared spectral level. Its curve has a rational boundary point, whereas
+   the selected C19 curve has no `ℚ₂` point. The genus-one/modular arithmetic
+   is thus not specific to C19; the selected torsor and family degeneration
+   pattern distinguish these examples. The C19 algebraic level 46 has a
+   rational point, so the local obstruction is not forced by the stencil.
+6. The quartic itself admits a primitive square solution modulo eight;
+   modulus 16 is needed for that model. Stage 5 checks the signed polynomial
+   and residue sets. The local-field normalization argument is still not Lean.
+7. Character squaring changes level 40 to 64 at the prepared point. No native
+   prime-indexed translation/refinement operators satisfying Hecke relations
+   have been found or formalized. This counterexample only excludes literal
+   Fourier powering, not every possible correspondence.
 
-The most valuable next formal proof is the projective genus-one/Jacobian
-bridge without a rational point assumption. The next arithmetic review
-should identify the eta product as the Jacobian's newform and verify its
-bad-prime factors against the exact small model. The stronger physical
-emergence claim remains open.
+The modular identification is externally known for Cremona 15a8 / LMFDB
+15.a7 and newform 15.2.a.a; it is not proved in Lean. The strongest next
+formal step is the projective genus-one/Jacobian bridge without a rational
+point assumption. The genuinely native Hecke mechanism remains open.

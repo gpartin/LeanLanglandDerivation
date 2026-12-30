@@ -1,3 +1,7 @@
 import LeanLanglandDerivation.Stage1Spectrum
 import LeanLanglandDerivation.Stage2LocalObstruction
 import LeanLanglandDerivation.Stage3JacobianCover
+import LeanLanglandDerivation.Stage4NearestNeighbor
+import LeanLanglandDerivation.Stage5QuarticLocal
+import LeanLanglandDerivation.Stage6NativeOperatorObstruction
+import LeanLanglandDerivation.Stage7FamilyComparison
