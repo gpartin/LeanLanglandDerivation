@@ -135,9 +135,11 @@ smooth, even in-plane variation does not demonstrate a two-dimensional
 Dirac law; a massive Dirac branch could also look quadratic near zero.
 A mode could exist in an untested component sector, so this
 is a scoped negative control, not a theorem that no surface Dirac mode
-can arise from the action. The next proof gate is the exact infinite
-opposite-phase profile; after that the full coupled tangent and its
-normalizable spinor modes must be derived. The prior zero-matter Dirac
+can arise from the action. The later full-component finite-slab test
+finds negative transverse-chi curvature for this prepared wall. The next
+gate is therefore a different action-supported background that passes
+the full tangent control, followed by a wall-to-spinor derivation. The
+prior zero-matter Dirac
 theorem remains valid on its own uniform-vacuum assumptions.
 
 The paper-level direct-method argument for an opposite-phase infinite
@@ -191,6 +193,17 @@ sign also leaves a nonzero transport commutator. These are explicit
 candidate failures, not a theorem that a future chi-supported surface
 spinor cannot carry another correspondence. The exact Dirac spin-return
 theorem remains in the separate Dirac repo, not imported here.
+
+Stage 24 corrects a possible ambiguity: the external Dirac proof has two
+internal four-component copies. The new Lean transport control includes
+both, and neither stays on a strictly isolated plane. The fuller numerical
+wall tangent then exposes negative localized transverse-chi directions
+omitted by the earlier axial restriction. The negative Rayleigh quotient
+is evidence that the prepared finite co-rotating wall is an energy saddle,
+not proof of dynamical instability or a general obstruction to all chi
+walls. The real/imaginary degeneracy of these modes is not evidence for
+the minus/plus Dirac copy pair. There is still no action-derived map from
+an inhomogeneous wall to those two four-component spinors.
 
 The exact full wedge variation shows explicitly which transverse vector
 components the axial script omits. It also contains a quadratic wedge

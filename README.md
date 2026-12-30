@@ -136,6 +136,14 @@ square when assigned as `T_n`, and that adding arbitrary ± spin signs to
 the three tested index-two covers still fails to preserve native transport.
 See [SPIN_RETURN_TEST.md](SPIN_RETURN_TEST.md) for source commits and limits.
 
+Stage 24 explicitly keeps the **two four-component Dirac copies** in the
+single-plane transport control. Lean proves each nonzero component leaks
+to the adjacent layer with response `-6u`. A new full-field finite-slab
+calculation finds a persistent negative transverse-chi tangent direction
+in the earlier occupied wall candidate. This is a co-rotating energy
+test, not a time-instability or surface-Dirac theorem. See
+[TWO_COPY_SURFACE_TEST.md](TWO_COPY_SURFACE_TEST.md).
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

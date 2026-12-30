@@ -235,3 +235,25 @@ environment with pinned C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff`.
 `admit`, or custom `axiom`. The point-count script confirmed the test
 values `a_7=0`, `a_11=-4`; the finite-slab interface script returned the
 previous reduced axial candidates, not a full surface spinor theorem.
+
+Stage 24 proves `isolated_two_copy_plane_leak`,
+`nonzero_copy_cannot_stay_on_single_plane`, and
+`occupied_transverse_chi_wedge_tangent_zero`. The two-copy labeling
+matches the separate Dirac classification, but the Stage 24 transport
+is a componentwise C19 Laplacian control, not an imported wall-spinor
+Hamiltonian. Printed axioms are only `propext`, `Classical.choice`,
+and `Quot.sound`.
+
+`scripts/check_full_wall_tangent.py` is a numerical finite-slab test of
+the complete co-rotating native-field Hessian, not a Lean theorem or
+infinite-wall proof. It checks the older restricted blocks, matrix
+symmetry and a separately calculated transverse-chi block. At 48,
+64 and 80 layers, the lowest opposite-phase level remains approximately
+`-15.52802815`; a Gaussian test gives a negative Rayleigh quotient.
+The numerical eigenmode pairs are real/imaginary field modes, not
+identified Dirac minus/plus copies. Negative co-rotating curvature
+does not alone prove time-domain instability.
+The full owner build through Stage 24 completed 7,619 jobs with pinned
+C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` in the shared
+environment. `git diff --check` passed; the Lean source scan found no
+`sorry`, `admit`, or custom `axiom`.

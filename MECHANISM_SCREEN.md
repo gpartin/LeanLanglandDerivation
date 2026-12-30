@@ -14,7 +14,7 @@ from the construction, not be assigned to a return path afterward.
 | Route | Concrete test and result | Missing bridge |
 | --- | --- | --- |
 | 1. Chi-guided coverings | Stage 18 proves all three bare index-two planar covers move the quarter mode off level 40. The same failure occurs for nearest-neighbor transport. | Derive a chi-dependent cover that commutes with the full coupled dynamics and composes at every prime. Open. |
-| 2. Two-dimensional Dirac surface | Stage 9 proves the `k_z=0` plane wave is uniform across `z` and an isolated plane leaks. Stages 11–17 derive occupied rotating-layer equations and a numerical opposite-phase wall candidate with reduced axial confined levels. | Prove an infinite stable interface and a full two-dimensional Dirac mode, then a native prime operation on it. Open. |
+| 2. Two-dimensional Dirac surface | Stage 24 keeps both four-component copies and proves that every nonzero component leaks from an isolated plane. A full 12-real-component finite-wall tangent exposes negative localized transverse-chi curvature omitted by the older axial calculation. | Find a different action-supported stable background, then derive both surface Dirac copies and prime operations. Open; this prepared wall is a poor stable-surface candidate. |
 | 3. Chi memory and delayed feedback | Stages 20–21 prove the first chi face response and spatial two-bond return. Stage 22 proves the full two-step prepared source response, isolating `144h⁴x` and retaining the evolved chi/psi force. | Obtain a natural prime-indexed operation whose return varies as `p` and respects the coupled evolution. Open. |
 | 4. Coherent divisor clocks | Stage 19 proves prepared period-divisibility returns. Their decoded filters are idempotent and the prime-two filter fails the Hecke square. | An action-derived coherent operation richer than the prepared Boolean readout. The tested candidate fails. |
 | 5. Wave multiplication with chi conversion | Stage 20 proves `Ψ_next(receiver,0) = -4h²xy/19` for explicit native inputs. Fourier characters multiply by adding momenta, but the prepared quarter-mode product moves level 40 to 64. | A repeatable, level-preserving, prime-indexed operation with chi feedback. Raw product fails. |
@@ -39,9 +39,10 @@ genuine genus-one arithmetic, but its shared Jacobian with the nearest-neighbor
 control shows that this fingerprint alone is not C19-specific. The level is
 chosen in the analysis; no Hecke action follows from the curve equation.
 
-**Best geometric hypothesis requiring prior work:** 2. A surface could make
-the planar rank-two arithmetic relevant, but the current reduced numerical
-wall spectrum is not a proof of the needed full surface theory.
+**Geometric hypothesis requiring a different background:** 2. A surface
+could make planar rank-two arithmetic relevant, but the prepared occupied
+wall has negative localized full-tangent curvature. The restricted axial
+levels cannot establish a stable surface Dirac branch.
 
 **Explicit failed simple candidates:** the bare coverings (1), divisor-readout
 filters (4), raw wave product (5), and direct Fourier refinement (within 6/10).

@@ -473,9 +473,15 @@ This argument uses standard compactness and lower-semicontinuity facts;
 its infinite-volume steps, the strict-positivity argument, and the
 profile's construction are **not yet formalized in Lean**. They should
 be reviewed before treating interface existence as a verified project
-theorem. The full 12-real-component tangent, a normalizable 2D spinor
+theorem. The rigorous full 12-real-component tangent, a normalizable 2D spinor
 branch, and the chi-based observer calibration remain open even if
 that existence argument is accepted.
+
+The direct-method discussion minimizes **inside the axial, real, odd
+profile class**. It does not establish a minimum under all native complex
+chi/psi perturbations. The later full-component finite-slab test below
+finds a negative transverse-chi direction for this candidate, so the
+restricted minimizer must not be called a stable physical surface.
 
 The first full-component step is formalized in Stage 17. At an axial
 occupied site \(\chi=(0,0,r)\), \(\psi=(u,0,0)\), the exact first wedge
@@ -625,3 +631,36 @@ There is no prime label or `pI` Hecke correction in this launch. The local
 amplitudes and time step are prepared values. Changing them can change the
 total chi response, but cannot by itself establish a family of operators
 obeying Hecke composition.
+
+## Two-copy surface and full wall tangent control
+
+The separate Dirac classification proves that the eight-corner fiber is
+the direct sum of a minus and a plus four-component copy, both carrying
+the same free uniform-vacuum Hamiltonian. Stage 24 keeps both copies in
+an exact isolated-plane transport test. Each component with amplitude
+`u` on `z=0` produces `-6u` at `z=1` under the native C19 Laplacian.
+This does not test a chi-supported spread-out wall mode.
+
+For the previously prepared occupied wall, Stage 24 also proves that a
+transverse chi perturbation in component zero makes no first-order
+wedge variation about axial `χ=(0,0,r)`, `Ψ=(u,0,0)`. The full-field
+finite-slab script evaluates all three complex components of each field.
+The decoupled transverse chi block at zero in-plane momentum is
+
+```
+K_jj = u_j² + 3(r_j²-361)⁵/19⁸ + 24,
+K_j,j±1 = -12.
+```
+
+This follows from the matter density and regulator coefficient in the
+pinned `gradC`, plus twice the normal C19 spring. On the numerical
+opposite-phase profile, its lowest level is about `-15.52802815` at
+48, 64 and 80 layers. A Gaussian trial vector gives Rayleigh quotient
+about `-8.070793` at 80 layers. The full numerical Hessian agrees
+with this analytic block to better than `6e-10` and with the older
+restricted blocks to about `2e-7`. See `TWO_COPY_SURFACE_TEST.md`.
+
+This is a negative direction of the finite co-rotating energy tangent.
+It does not alone establish time-domain instability, nor identify any
+of these tangent channels with the two Dirac copies. The wall-to-spinor
+map has only been derived in the separate free uniform-vacuum setting.
