@@ -40,6 +40,14 @@ exceptional levels. The family discriminant formula and fiber classification
 remain to be formalized; the Lean theorem currently proves the elementary
 factorization and roots of the displayed polynomial.
 
+The expanded family quartic has coefficients `(12,96−8t,
+t²−32t+216,96−8t,12)`. Its binary-quartic invariants are
+`I=t⁴−64t³+1264t²−9216t+20736` and
+`J=−2(t²−32t+144)(t⁴−64t³+1240t²−9216t+20736)`.
+Lean proves these polynomial identities. The corresponding
+`4I³−J²=6912 t⁴(t−36)(t−12)²(t−4)` was computed independently;
+it is not yet a Lean theorem.
+
 As a control, a face-only stencil with the same face weights has symbol
 `4((1−cx)+(1−cy)+(1−cz))`, bounded above by 24 on real momenta; it cannot
 reach the native `λ=40` level. This fixed-normalization comparison does not

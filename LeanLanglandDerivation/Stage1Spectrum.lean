@@ -77,6 +77,24 @@ theorem fiber_discriminant_factor (t x : ℚ) :
   unfold fiberYDiscriminant
   ring
 
+theorem fiber_discriminant_coefficients (t x : ℚ) :
+    fiberYDiscriminant t x =
+      12*x^4 + (96-8*t)*x^3 + (t^2-32*t+216)*x^2 +
+      (96-8*t)*x+12 := by
+  unfold fiberYDiscriminant
+  ring
+
+theorem family_quartic_I (t : ℚ) :
+    12*12*12 - 3*(96-8*t)^2 + (t^2-32*t+216)^2 =
+      t^4-64*t^3+1264*t^2-9216*t+20736 := by ring
+
+theorem family_quartic_J (t : ℚ) :
+    72*12*(t^2-32*t+216)*12 +
+      9*(96-8*t)^2*(t^2-32*t+216) -
+      54*12*(96-8*t)^2 - 2*(t^2-32*t+216)^3 =
+      -2*(t^2-32*t+144)*
+        (t^4-64*t^3+1240*t^2-9216*t+20736) := by ring
+
 theorem exceptional_parameter_factor (t : ℚ) :
     256*t^4*(t-36)*(t-12)^2*(t-4) = 0 ↔
       t = 0 ∨ t = 36 ∨ t = 12 ∨ t = 4 := by
