@@ -67,6 +67,18 @@ Stage 9 proves `native_planar_restriction`,
 symbol and the classical real cosine triple-angle identity; none asserts
 a surface-localized sector or a Hecke relation. The printed Stage 9 audits
 contain only `propext`, `Classical.choice`, and `Quot.sound`.
+Stage 10 imports `C19Core.Action` at the same pinned Core revision and
+proves `substrate_texture_psi_expansion`,
+`psi_texture_quadratic_lower_bound`, and
+`normalized_texture_mass_floor`. The expansion retains the sixth-power
+radial well and chi spring in the background energy. The positivity result
+assumes nonnegative bond weights and a nonzero normalization
+scale; fixed-magnitude specialization assumes every site's chi density
+is `chi0²`. It is a quadratic-form bound, not an interface existence or
+eigenmode theorem.
+The full build including Stage 10 completed successfully (7,577 Lake jobs).
+Its printed endpoint audits contain only `propext`, `Classical.choice`,
+and `Quot.sound`; no `sorry` or custom axiom appears in the Lean source.
 The full owner build including Stage 9 completed successfully (7,571 Lake
 jobs); the source scan found no `sorry` or custom `axiom` declarations.
 The full project build completed at 7,563 jobs with the pinned shared

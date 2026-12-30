@@ -44,6 +44,12 @@ momentum refinement on a real C19 mode and
 proves that this direct pullback fails to preserve level 40 or commute with
 native transport. A summed prime-indexed correspondence remains open.
 
+Stage 10 computes the exact quadratic psi response around an arbitrary
+static chi texture from the current action, including its chi spring.
+At fixed chi magnitude, orientation changes cannot lower the psi tangent
+energy below its uniform mass floor. A self-consistent coupled interface
+or magnitude dent would require a separate calculation.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

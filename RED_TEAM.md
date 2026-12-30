@@ -58,3 +58,18 @@ the exact transport multiplier. This rules out that simple pullback as the
 native Hecke operator. A weighted sum over all index-three refinements
 could behave differently; no action-derived weights, invariant state
 space or two-step composition law have been established.
+
+Stage 10 rejects an unproved shortcut toward a 2D electron. The pinned
+action includes a chi spring absent from the older quartic Dirac reference
+model. Its exact psi quadratic form around any fixed chi texture is an
+on-site nonnegative density term plus a nonnegative wedge-bond term.
+At fixed chi magnitude, rotating its orientation cannot create a
+below-gap psi well or the presumed sign-changing scalar Dirac mass.
+This is not a no-go for the fully coupled nonlinear fields, chi magnitude
+dents, or modes embedded in the continuum. A physical surface electron
+would need a stationary coupled background, normalizable transverse
+profile, effective two-dimensional Dirac dynamics, and a chi-calibrated
+observer readout. None is established here.
+The fixed-texture calculation does not establish that its background
+solves the current χ equation; stability and dynamics must be checked
+before interpreting the quadratic form as a physical surface spectrum.

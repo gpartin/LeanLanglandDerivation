@@ -259,3 +259,47 @@ This is a test of **one** candidate. A classical Hecke operator sums over
 all index-`p` sublattices and includes normalization; it is not simply
 the map `k ↦ pk`. The planar direction count and this counterexample
 neither construct nor exclude a more subtle native correspondence.
+
+## Surface Dirac interface: action-level quadratic test
+
+Stage 10 imports the **current** pinned `C19Core.Action`. For any static
+`χ` texture and a perturbation `ψ=εu`, it proves the exact potential
+expansion on a finite weighted lattice:
+
+`V(χ,εu) = V(χ,0) + ε² Qχ(u) + ε⁴/4 Σ_i |u_i|⁴`, with
+
+`Qχ(u) = 1/2 Σ_i |χ_i|² |u_i|²
+       + 1/(2·19²) Σ_b w_b |χ_source∧u_source − χ_target∧u_target|²`.
+
+The second line is nonnegative when the native bond weights are positive.
+At fixed `|χ_i|²=19²`, Lean proves
+`Qχ(u) ≥ (19²/2) Σ_i |u_i|²`. A rotation of `χ` at constant magnitude
+therefore leaves the on-site mass-squared coefficient unchanged and cannot
+make the *quadratic ψ energy* dip below the uniform mass floor. The signed
+mass wall used in the textbook continuum surface-Dirac construction is
+not supplied by this native fixed-magnitude texture.
+
+For comparison, the already-established **uniform-vacuum continuum**
+Dirac Hamiltonian is `H₃=αₓpₓ+αᵧpᵧ+α_zp_z+βm`. At `p_z=0`, its two
+four-spinor coordinate blocks `(0,3)` and `(1,2)` carry respectively
+`H₊=[[m,pₓ−ipᵧ],[pₓ+ipᵧ,−m]]` and
+`H₋=[[m,pₓ+ipᵧ],[pₓ−ipᵧ,−m]]`. That is a valid algebraic 2D Dirac
+reduction but is uniform through `z`. A localized continuum mass-wall
+solution would use a normal profile and both blocks; no such signed
+position-dependent `m(z)` is derived from the current C19 action.
+
+The current action has a **χ spring** in `V(χ,0)`; the older quartic Dirac
+reference action did not. Hence an arbitrary zero-ψ orientation texture
+is not a zero-cost vacuum of the current action. Stage 10 retains the
+spring in the baseline rather than silently using that older result.
+
+This bound is for the ψ tangent with χ held fixed. It does not exclude
+surface modes coupled to χ fluctuations, a nonuniform-magnitude χ dent,
+or an embedded mode above the bulk mass floor. The existing four-component
+Dirac theorem is a continuum/tangent result at a uniform vacuum; deriving
+its factorization and the inhabitant's χ-calibrated time and distance for
+a nonuniform interface remains open. A candidate interface must first
+satisfy the current coupled field equations and then support a normalizable
+third-direction profile whose in-plane evolution closes.
+An arbitrary fixed texture need not satisfy those equations, so the
+quadratic expansion alone is not a physical interface solution.
