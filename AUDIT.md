@@ -36,14 +36,14 @@ audits for the native symbol, torus equivalence, quartic factor, family
 factor and exceptional-parameter factor contained only `propext`,
 `Classical.choice`, and `Quot.sound`.
 
-This local build used a path manifest because the sandbox could not resolve
-`github.com`. The portable project `lakefile.toml` pins the same C19Core
-revision by Git for normal CI. The cached C19Core checkout at
+This local build used path overrides because the shell could not resolve
+`github.com`. The committed portable `lake-manifest.json` and `lakefile.toml`
+pin the same C19Core revision by Git for CI. The cached C19Core checkout at
 `256162ba4119650411258c4776638458ad21a481` is not the source used for
 the final pinned check. After adding the affine maps and modulo-eight
 obstruction and Jacobian covering stage, the full `LeanLanglandDerivation`
-library build completed successfully (7,555 Lake jobs). The local path manifest is a build
-adapter and is not committed; CI resolves the pinned Git dependency normally.
+library build completed successfully (7,555 Lake jobs). Local path overrides
+are uncommitted; CI resolves the pinned Git dependencies normally.
 
 Stages 4–7 prove the nearest-neighbor Laurent-to-elliptic map and inverse
 on a specified open set, the quartic modulus-16 obstruction, the distinct
