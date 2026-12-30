@@ -23,6 +23,7 @@ from the construction, not be assigned to a return path afterward.
 | 8. Periodic chi backgrounds | Stages 11–17 give one exact occupied homogeneous history and a finite-slab interface candidate. No periodic prime family is derived. | Solve the coupled native equations for a natural family, show its transfer maps preserve a common space and obey the prime recurrence. Open. |
 | 9. Localized excitation family | The interface calculations probe concentration, but not stable localized particles or a prime-indexed family. | Existence, stability, native indexing and operator composition all remain open. |
 | 10. Spectral curve dynamics | The exact prepared level-40 curve has a quartic and a companion elliptic curve; finite-field checks match 43 good primes through 199. Stage 7 finds the same Jacobian in an ordinary nearest-neighbor control, and Stage 18 rules out bare-covering symmetry of the selected level. | Native selection of the spectral level, a natural operator on its arithmetic states, and independent Hecke eigenvalues. Open. |
+| 11. Native lattice translations | Stage 28 proves site translation commutes with the **complete nonlinear** chi/psi update. Its operators compose by addition of displacement. For the natural single-axis distance indexing, the prime-2 and prime-3 product differs from index 6 on a point field; at prime 2 the square lacks the required `+2 I` term. | A nontrivial correspondence or state space beyond single-site translations. Prime labels and the return coefficient cannot be supplied by translation distance alone. Open. |
 
 ## Ranking and decision
 
@@ -45,8 +46,15 @@ wall has negative localized full-tangent curvature. The restricted axial
 levels cannot establish a stable surface Dirac branch.
 
 **Explicit failed simple candidates:** the bare coverings (1), divisor-readout
-filters (4), raw wave product (5), and direct Fourier refinement (within 6/10).
+filters (4), raw wave product (5), direct Fourier refinement (within 6/10),
+and single-axis translations indexed by distance (11).
 These failures are scoped to the stated preparations and operators.
+
+Stage 28 is the strongest exact dynamics-symmetry test so far: unlike bare
+coverings, translation really commutes with the action-derived nonlinear
+update, yet its additive group law has no native weight-two Hecke correction.
+This does **not** exclude sums of translations, chi-dependent operations,
+or correspondences on a separately justified arithmetic state space.
 
 No route currently meets the Hecke test. This screen does not establish a
 Langlands correspondence from the action or a connection to the Riemann

@@ -313,3 +313,14 @@ tangent and Krylov rank test in `scripts/check_live_core_tangent.py` is
 numerical, not a Lean theorem or a proof of a complete occupied Dirac
 sector. An infinite-lattice derivative theorem, invariant sector, and
 intertwining map remain unproved.
+
+Stage 28 proves `siteShift_neighbor`, `shift_lap`, `shift_area_lap`,
+`shift_gradP`, `shift_gradC`, `shift_next`, `shift_composition`,
+`prime_translation_not_multiplicative`, and
+`prime_two_translation_no_hecke_return`. `shift_next` concerns the complete
+action-derived nonlinear update on arbitrary infinite-lattice fields.
+The two Hecke tests concern only single-axis translations indexed by
+integer distance, with a finitely supported point matter field as witness.
+No claim is made about all translation combinations, dressed operators,
+or a modular correspondence. All printed axiom sets contain only
+`propext`, `Classical.choice`, and `Quot.sound`.

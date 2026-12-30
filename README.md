@@ -172,6 +172,13 @@ directions under repeated tangent action on two periodic boxes. This
 does not exclude a different dressed Dirac sector. See the Stage 27
 section of [LIVE_CORE_SPIN_PROBE.md](LIVE_CORE_SPIN_PROBE.md).
 
+Stage 28 tests a genuine native symmetry as a possible arithmetic
+operator. Lean proves arbitrary site translations commute with the full
+nonlinear update, then proves that translations indexed by prime distance
+fail the coprime composition and prime-square return rules of weight-two
+Hecke operators. This rules out that specific candidate, not all possible
+native correspondences. See [MECHANISM_SCREEN.md](MECHANISM_SCREEN.md).
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;
