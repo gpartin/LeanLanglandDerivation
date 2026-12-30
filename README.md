@@ -129,6 +129,13 @@ independent exact-rational check are in [DERIVATION.md](DERIVATION.md) and
 `scripts/check_two_step_response.py`. This is a two-step response, not a
 prime-indexed operator or a Hecke relation.
 
+Stage 23 tests the spin-1/2 suggestion directly. The separate native Dirac
+derivation proves the `2π` sign flip and `4π` return. Lean here proves that
+repeated full turns collapse to even/odd behavior, fail the prime-two Hecke
+square when assigned as `T_n`, and that adding arbitrary ± spin signs to
+the three tested index-two covers still fails to preserve native transport.
+See [SPIN_RETURN_TEST.md](SPIN_RETURN_TEST.md) for source commits and limits.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

@@ -219,3 +219,19 @@ The full owner build through Stage 22 completed 7,615 jobs with pinned
 C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` in the shared
 environment. `git diff --check` passed and the Lean source scan found no
 `sorry`, `admit`, or custom `axiom`.
+
+Stage 23 proves `spin_turn_even`, `spin_turn_odd`,
+`spin_turn_seven_equals_eleven`,
+`spin_turn_assignment_fails_hecke_square_two`, and
+`spin_signed_three_covers_not_transport_symmetry`. These test the exact
+endpoint law proved externally in LeanDiracDerivation at
+`76cd3496654f598c2e90181df35bd749c8364624`; that external theorem
+is read and cited but not imported into the owner build. The signed-cover
+result uses Stage 18's action-derived transport commutator. All printed
+Stage 23 axioms are `propext`, `Classical.choice`, and `Quot.sound`.
+The full owner build through Stage 23 completed 7,617 jobs in the shared
+environment with pinned C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff`.
+`git diff --check` passed and the Lean source scan found no `sorry`,
+`admit`, or custom `axiom`. The point-count script confirmed the test
+values `a_7=0`, `a_11=-4`; the finite-slab interface script returned the
+previous reduced axial candidates, not a full surface spinor theorem.

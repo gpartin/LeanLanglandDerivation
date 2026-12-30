@@ -183,6 +183,15 @@ amplitude already changes with prepared matter `y` after one step. Thus
 neither 36 nor 144 is a universal physical return amplitude. No prime-indexed
 family, invariant spectral space, or Hecke recurrence is derived.
 
+Stage 23 tests the tempting identification of the spin-1/2 return with a
+Hecke return. Repeated native full-turn signs have only even/odd classes;
+assigning them prime labels fails the Hecke square already at two. Giving
+each of the three prepared planar index-two covers an arbitrary ± spin
+sign also leaves a nonzero transport commutator. These are explicit
+candidate failures, not a theorem that a future chi-supported surface
+spinor cannot carry another correspondence. The exact Dirac spin-return
+theorem remains in the separate Dirac repo, not imported here.
+
 The exact full wedge variation shows explicitly which transverse vector
 components the axial script omits. It also contains a quadratic wedge
 term whose pairing with the pre-existing area difference enters the
