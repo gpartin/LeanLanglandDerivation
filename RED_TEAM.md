@@ -276,3 +276,14 @@ and exact paired-update identity, not a general infinite-lattice
 Fréchet derivative theorem. A `Z₂` parity sector is far larger than a
 four-component spinor and does not by itself establish spin-1/2,
 localized particle stability, or any prime-indexed operation.
+
+Stage 33 finds an exact action-derived bright/dark split in the local
+area response. The full transverse finite-box force spectrum finds two
+distinct core-localized force eigenvalues on both box sizes, while the
+separate free Dirac readout theorem needs equal uniform KG channels.
+That theorem therefore cannot simply be applied to these occupied-core
+modes. The calculation does not prove a general no-go for a dressed
+Dirac operator, nor infinite-volume mode existence. Exact parity
+combined with translation remains additive in its displacement labels;
+Lean disproves the coprime 2,3 Hecke product for this explicit native
+candidate. A true prime-indexed route is still missing.

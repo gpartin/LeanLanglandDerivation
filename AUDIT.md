@@ -381,3 +381,20 @@ transverse chi/matter odd support. A formal theorem that differentiates
 this symmetry to the full tangent is still absent. Parity is not a
 spin-1/2 or eight-component Dirac representation. Printed endpoint
 axiom sets contain only `propext`, `Classical.choice`, and `Quot.sound`.
+
+Stage 33 proves `dark_matter_area_variation_zero`,
+`dark_matter_area_feedback_zero`, `bright_matter_area_feedback`,
+`bright_matter_area_feedback_nonzero`,
+`parity_commutes_with_translation`,
+`parity_decorated_shift_next`,
+`parity_decorated_shift_composition`, and
+`parity_decorated_shift_two_three_not_multiplicative` from the pinned
+action and previously verified native symmetry. The bright/dark split
+is local area feedback only. The parity-decorated shift theorem excludes
+one explicit prime-route candidate, not all native correspondences.
+Printed axiom sets contain only `propext`, `Classical.choice`, and
+`Quot.sound`. The `check_full_transverse_spectrum.py` results are
+finite-box numerical controls, not Lean theorems. The free Dirac readout
+at separate `LeanDiracDerivation` commit
+`76cd3496654f598c2e90181df35bd749c8364624` is reviewed, not
+imported into this build or extended to the occupied core.

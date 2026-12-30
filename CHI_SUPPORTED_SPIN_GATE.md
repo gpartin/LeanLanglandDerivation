@@ -125,3 +125,55 @@ space. A single repeated spin/clock route and the fixed bare covers are
 excluded. The next rigorous gate is to formalize the derivative consequence
 of Stage 32 in Lean and derive (rather than choose) a map from its
 localized odd modes to the cubical Dirac representation.
+
+## Stage 33: direct occupied-core Dirac and parity-route checks
+
+The separate free Dirac derivation at
+`LeanDiracDerivation` commit `76cd3496654f598c2e90181df35bd749c8364624`
+proves `cubical_phase_readout_intertwines` for **two identical uniform
+continuum Klein–Gordon channels** with one common nonzero mass. Its
+`cubicalPhaseReadout` uses their two positions and two velocities.
+It does not supply an occupied-core map. Stage 33 tests the necessary
+local channel structure against the unchanged pinned C19Core action.
+
+For core `chi=(c,0,r)` and matter `psi=(0,p,0)`, a transverse matter
+change `(f,0,b)` changes the middle area by `m=c*b-r*f`. The native
+area adjoint sends it back as `(-conj(r)*m,0,conj(c)*m)`. Lean proves:
+
+* The dark direction `(f,b)=(c,r)` has zero area variation and feedback.
+* The bright direction `(f,b)=(-conj(r),conj(c))` has feedback equal to
+  `(c*conj(c)+r*conj(r))` times that direction. If this native squared
+  norm is nonzero, the bright response cannot vanish.
+
+These are exact local identities, not the full tangent eigenvalues.
+Other terms in the action can couple or offset them. The full nonradial
+real-linear transverse force tangent is independently probed with
+`python scripts/check_full_transverse_spectrum.py --side 8 --modes 6`
+and the same command with `--side 12`. The two core-localized eigenvalues
+are approximately `(-669.153327,-590.339932)` and
+`(-669.257158,-590.427223)`, respectively. Each is doubled as a real
+phase pair; that doubling is **not** two equal complex KG channels.
+Core shares exceed `0.99869`, and eigenpair residuals for these four
+values are below `5e-12`. The script checks real matrix symmetry.
+These are finite periodic-box force eigenvalues; the rotating two-layer
+Floquet spectrum and spatial propagation need separate treatment.
+
+Thus directly substituting these two distinct localized force eigenvalues
+into the single-mass **free** readout would break its equal-channel
+premise. This does not exclude a different dressed or variable-mass
+Dirac map. No invariant occupied-core spinor fiber has been derived.
+
+Lean also proves `parity_commutes_with_translation` and tests the
+new native symmetry `parityDecoratedShift n = parity ∘ shift n`.
+Two such operations compose to the ordinary shift by the **sum** of
+their displacements, because parity squares to one. On an exact point
+field, the labels 2 and 3 therefore fail the required coprime product
+label 6. Chi-supported parity supplies an involution, but no independent
+prime-indexed correspondence or weight-two Hecke rule. This exclusion
+applies only to parity-decorated translations.
+
+The strongest next gate is an explicit invariant, localized map from
+the occupied odd tangent to a cubical Dirac phase space, including the
+spatial incidence and proper-time readout. Only then can a truly native
+prime-indexed operation be tested on that space; neither parity nor
+translation provides one by itself.

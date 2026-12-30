@@ -200,6 +200,13 @@ chi/matter perturbations the odd component sector. This explains their
 linearized channel closure structurally, but does not identify that
 large sector with a cubical Dirac spinor or a Hecke action.
 
+Stage 33 identifies an exact bright/dark split in the occupied core's
+native area response. Full transverse numerical spectra on sides 8 and
+12 find two distinct strongly localized force eigenvalues, so the existing
+uniform-vacuum free Dirac readout has not been transported to this core.
+Decorating native translations with the exact chi parity still fails
+coprime prime composition. See [CHI_SUPPORTED_SPIN_GATE.md](CHI_SUPPORTED_SPIN_GATE.md).
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;
