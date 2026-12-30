@@ -31,6 +31,11 @@ the two planar spectral families, and a counterexample to literal Fourier
 squaring as a level-preserving operator. The shared Jacobian is therefore not
 specific to C19. No native Hecke action or Langlands mechanism has been proved.
 
+Stage 8 tests the Dirac bit-counting lead against prime-indexed lattice
+refinements. The planar and full three-dimensional direction counts differ;
+the latter cannot realize the simple two-step scalar-return explanation
+of the GL₂ Hecke correction. See the derivation for the exact scope.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

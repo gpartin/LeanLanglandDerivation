@@ -31,8 +31,18 @@
    prime-indexed translation/refinement operators satisfying Hecke relations
    have been found or formalized. This counterexample only excludes literal
    Fourier powering, not every possible correspondence.
+8. Dirac's three-bit incidence count is an internal cubical-cell theorem.
+   It equals the planar prime-direction count only at `p=2`; it does not
+   provide an all-prime operator family. Rank-three scalar refinement has
+   index `p³`, so a two-step index-`p` path cannot produce the GL₂-style
+   scalar-return term on the full native lattice. A chosen planar slice
+   has the right index arithmetic, but neither its selection nor the
+   required signed path composition follows from the action here.
 
 The modular identification is externally known for Cremona 15a8 / LMFDB
 15.a7 and newform 15.2.a.a; it is not proved in Lean. The strongest next
 formal step is the projective genus-one/Jacobian bridge without a rational
-point assumption. The genuinely native Hecke mechanism remains open.
+point assumption. For the native Hecke mechanism, the next target is a
+prime-indexed operator on one action-derived state space, together with a
+signed two-step path decomposition. The current residue and direction
+counts do not construct that operator.

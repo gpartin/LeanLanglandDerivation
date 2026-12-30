@@ -198,3 +198,30 @@ Literal Fourier-character squaring takes `(i,i)` from level 40 to
 endomorphism. It excludes one obvious rescaling proposal, not all
 correspondences. No independent prime-indexed operators or Hecke
 relations have been derived from the unchanged action.
+
+## Dirac bit incidence and prime-refinement control
+
+The separate LeanDiracDerivation source at
+`6658231bc769bf31956f6f0f41c3eba37e3aa76e` proves
+`cubical_kahler_dirac_square`: its oriented three-bit incidence operator
+satisfies `D²=3I`. Same-axis two-step crossings return; opposite routes
+around a face cancel by their signs. Those eight labels are **internal
+oriented cells**, not eight physical C19 sites. This result is cited here,
+not imported as a Lean dependency or shown to act on the spectral curve.
+
+Stage 8 tests prime-indexed lattice counts using Mathlib's projective-space
+cardinality theorem. Modulo a prime `p`, rank two has
+`#P¹(F_p)=p+1` directions and rank three has
+`#P²(F_p)=p²+p+1`. The fixed Dirac three-bit count coincides with
+`p+1` only at `p=2`. Scalar quotient residues number `p²` in rank two
+and `p³` in rank three. Two index-`p` refinement steps have total index
+`p²`, so they cannot end at the rank-three scalar refinement `pL`.
+
+In the classical rank-two lattice Hecke construction, `p+1`
+intermediate index-`p` sublattices lie on a two-step path to `pL`;
+one copy already occurs in the index-`p²` operator, leaving `p`.
+That path-count interpretation and the projective-direction-to-sublattice
+bijection are **not formalized here**. The planar slice is selected by the
+analysis; the Dirac signs have not been shown to produce positive Hecke
+path multiplicities; and the native action has not selected prime-indexed
+refinements or a common space on which their operators act.

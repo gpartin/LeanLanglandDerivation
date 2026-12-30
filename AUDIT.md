@@ -50,6 +50,15 @@ on a specified open set, the quartic modulus-16 obstruction, the distinct
 family invariant-discriminant factorizations, and failure of character
 squaring to preserve level 40. The general projective-geometry conclusions
 remain classical deductions, not formal Lean theorems.
+Stage 8 applies Mathlib's projective-space cardinality theorem to the
+rank-two and rank-three residue spaces and proves the scalar-quotient
+index mismatch. The Dirac bit-incidence theorem is cited from a separate
+repository at revision `6658231bc769bf31956f6f0f41c3eba37e3aa76e`;
+it is not imported into this Lean library. The sublattice interpretation
+of the counts and any Hecke operator relation remain unformalized.
+The Stage 8 direct Lean compile passed with `-DwarningAsError=true`; the
+full owner build completed 7,569 Lake jobs. Its printed theorem audits
+contained only `propext`, `Classical.choice`, and `Quot.sound`.
 The full project build completed at 7,563 jobs with the pinned shared
 environment. Printed audits of all new stage endpoints contained only
 `propext`, `Classical.choice`, and `Quot.sound`. The exact count script
