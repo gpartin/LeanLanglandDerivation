@@ -61,6 +61,9 @@ period in pointwise limits at fixed branching scale. Neither construction
 has the required classical spectrum. Computing prime tests with prepared
 clocks does not itself create the Euler product or identify its zeros.
 
+The first pinned-action wave product and its spectral-level control are now
+proved in `Stage20NativeWaveProduct.lean`; see the derivation ledger.
+
 **Best next mathematical test:** derive, from the pinned action, one
 state-space-preserving family of prime-indexed correspondences whose
 composition contains the extra prime-square term. Check its action on the
@@ -69,3 +72,26 @@ native transport spectrum *before* comparing eigenvalues with the
 infinite-scale return law and its zero-count asymptotics are additional
 requirements. The existing calculator and finite graph results do not
 establish either bridge.
+
+## Pinned-action wave product
+
+With axial background `χ₂=19`, prepare `χ₀=x` and `Ψ₂=y` at one source
+site. A face-neighbor receiver begins with no matter. With equal initial
+Cauchy layers and step `h`, Lean now proves directly from the pinned
+C19Core gradient and update:
+
+```text
+gradP(receiver, component 0) = 4xy/19
+Psi_next(receiver, component 0) = -4h²xy/19.
+```
+
+The native face weight two and action variation supply the coefficient.
+This closes the first multiplication handoff under the current action.
+The older two-stage cascade and signal restoration have not been ported.
+
+Lean also proves that pointwise products of exact lattice Fourier
+characters add their momenta. Two prepared planar quarter characters
+produce torus coordinates `(-1,-1)` from `(i,i)`. The exact C19 transport
+level changes from 40 to 64. Raw bilinear mode multiplication therefore
+does not preserve that selected spectral level and cannot alone be its
+Hecke operation. A coupled or projected native correspondence remains open.

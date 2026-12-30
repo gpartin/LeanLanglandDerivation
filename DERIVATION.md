@@ -534,3 +534,27 @@ square nearest-neighbor transport gives commutator
 nonconstant dispersion level is therefore generic, not a special
 arithmetic fingerprint of the C19 action. These tests narrow the search;
 they do not construct Hecke eigenvalues or establish Langlands emergence.
+
+## Pinned native product and spectral control
+
+Stage 20 prepares one source with axial background `χ₂=19`, transverse
+displacement `χ₀=x`, and matter displacement `Ψ₂=y`. The face-neighbor
+receiver initially has no matter. The action-derived C19 gradient and
+centered update give the exact first signal
+
+\[
+\operatorname{gradP}_{0}(\text{receiver})=\frac{4xy}{19},\qquad
+\Psi_{0}^{\text{next}}(\text{receiver})=-\frac{4h^2xy}{19}.
+\]
+
+The sign and coefficient follow from the wedge, native face weight two,
+and negative-gradient update. Lean checks the explicit initial field and
+its one-step output. This is the first handoff of an analog multiplier.
+
+Pointwise multiplication of exact spatial characters adds momenta. At
+the selected planar quarter mode the coordinates square from `(i,i)`
+to `(-1,-1)`. The exact C19 transport symbol takes values 40 and 64,
+respectively. A raw product is not level preserving on this mode. A
+Hecke candidate needs an independently derived correspondence that acts
+on the same spectral state space and has the prime-indexed composition
+law; none is proved here.

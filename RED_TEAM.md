@@ -46,6 +46,13 @@
    bit-adder simulator uses different governing equations from this pinned
    C19Core action. The CubicalZeta graph critical line concerns a finite
    graph zeta, not the classical Riemann zeta zeros.
+10. Stage 20 closes only the first action-level multiplication handoff.
+    It does not prove the older two-step cascade in the pinned core or a
+    programmable multiplier with arbitrary inputs and continuous output.
+    The Fourier character product changes the prepared level 40 to 64,
+    so uncorrected bilinear mode multiplication cannot be the needed
+    level-preserving Hecke correspondence. A physically selected projection
+    or coupled spectral operation would be a new theorem.
 
 The modular identification is externally known for Cremona 15a8 / LMFDB
 15.a7 and newform 15.2.a.a; it is not proved in Lean. The strongest next

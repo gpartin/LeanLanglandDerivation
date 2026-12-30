@@ -17,3 +17,4 @@ import LeanLanglandDerivation.Stage16AxialFourierControl
 import LeanLanglandDerivation.Stage17FullWedgeTangent
 import LeanLanglandDerivation.Stage18HeckeCoveringTest
 import LeanLanglandDerivation.Stage19ClockArithmeticControl
+import LeanLanglandDerivation.Stage20NativeWaveProduct

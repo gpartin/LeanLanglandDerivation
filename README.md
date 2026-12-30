@@ -98,6 +98,15 @@ the prime-two filter fails the weight-two Hecke square relation. This is
 an exact control on a prepared readout, not a theorem that the pinned
 action generates prime-indexed operators. See [CLOCK_BRIDGE.md](CLOCK_BRIDGE.md).
 
+Stage 20 proves the first wave multiplication step directly from the pinned
+C19Core infinite-lattice action gradient: prepared chi and matter inputs
+`x` and `y` create the adjacent matter component `-4h²xy/19` after one
+centered update. Pointwise products of exact Fourier characters add their
+momenta; at the prepared planar quarter mode this raw product changes the
+C19 transport level from 40 to 64. This excludes its uncorrected use as
+a level-preserving Hecke operation on that mode. The second multiplication
+stage and any native prime-indexed operator remain open.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;
