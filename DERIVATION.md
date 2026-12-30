@@ -366,3 +366,129 @@ LeanDiracDerivation cannot be directly reused for this occupied interface.
 The missing step is an exact coupled linearization about a proved interface,
 followed by a normalizable transverse eigenmode and its in-plane Dirac
 dynamics with chi-calibrated time and distance.
+
+## Occupied well, phase control, and alternate interface
+
+The exact rotating-profile equations are the Euler equations for the
+co-rotating one-dimensional functional with on-site term
+\[
+U_\omega(r,u)=\frac{(r^2-361)^6}{4\,19^8}
++\frac{r^2u^2}{2}+\frac{u^4}{4}-\frac{\omega^2u^2}{2},
+\qquad \omega^2=\frac{355585}{1024},
+\]
+and normal-bond term
+\(6(r_{z+1}-r_z)^2+(6/361)(r_{z+1}u_{z+1}-r_zu_z)^2\).
+This auxiliary functional encodes the rotating ansatz; it is not the
+conserved native Hamiltonian.
+
+Lean proves that \(U_\omega\) has a global floor at
+\((r,u)=(19/2,513/32)\), with the same value under opposite signs. After
+minimizing the quartic in \(u\), the exact difference from this floor for
+\(s=r^2\le\omega^2\) factors as
+\[
+\frac{(4s-361)^2Q(s)}{278258696863744},\quad
+Q(s)=256s^4-508288s^3+406601520s^2-163343298832s
++28073829706773.
+\]
+For \(s\le\omega^2<361\), writing \(t=361-s\ge0\) gives
+\(Q=256t^4+138624t^3+56298672t^2+20323820592t
++2530550893109>0\). For \(s\ge\omega^2\), the on-site energy is
+nonnegative, above the negative occupied floor. The bulk therefore has
+an on-site double well in the chi sign. The exact opposite-phase sign
+step has bond cost 2166; keeping the same matter phase adds
+\(6(513/32)^2\) in wedge-area cost.
+
+For a spatially varying imaginary matter perturbation
+\(\psi_z=u_z+i\epsilon v_z\), Lean derives the **exact native-force**
+identity
+\[
+\operatorname{Im}(F_{\psi,z}-\omega^2\psi_z)
+=\epsilon L_{\rm phase}v_z+\epsilon^3v_z^3,
+\quad L_{\rm phase}v_z=(r_z^2+u_z^2-\omega^2)v_z
++\frac{12}{361}r_zD(rv)_z.
+\]
+It proves that \(L_{\rm phase}u=0\) whenever the background satisfies
+the exact recurrence. This global phase vector does not decay at infinity
+for the occupied bulk, so it is not a confined mode. A two-site test with
+\(r_0=-a,r_1=a,u_0=u_1=b\) has phase curvature
+\(2(a^2+b^2-\omega^2+(12/361)a^2)\). Lean proves it is negative if
+\(a,b>0\) and \(r_2u_2<2ab\). The finite-slab same-phase root meets
+this inequality; its phase block has a localized negative eigenvalue
+near \(-3.5644\). This is a negative direction of the restricted
+co-rotating response, not a proof of real-time exponential growth in
+the full two-field system.
+
+A better numerical lead lets matter change sign with chi across the
+central bond. On 40 positive layers, it gives
+\(r_1\approx9.182737\), \(u_1\approx16.216974\), with maximum
+force residual about \(2.5\times10^{-12}\). Its restricted phase block
+has no negative eigenvalue in this finite test. The axial amplitude/chi
+block has two interface-concentrated levels near 352.8657 and 358.4752
+at zero in-plane momentum; at \(k_x=0.1\) they move to about 352.8876
+and 358.4881. They are separated and shift smoothly near zero in this
+test. A massive Dirac mode can also have a quadratic small-momentum
+energy shift; these data alone neither prove nor refute that structure.
+No first-order Clifford relation or spinor readout is established. The matrix
+covers only axial chi and complex matter components. It omits the other
+native vector components and cannot certify full stability or a spinor
+mode.
+
+The in-plane coefficients used in that reduced calculation come from
+the exact 18-neighbor weighted sum:
+\(A=24-4(\cos k_x+\cos k_y)-4\cos k_x\cos k_y\) and
+\(B=2+2\cos k_x+2\cos k_y\), with normal operator
+\(Af_z-B(f_{z+1}+f_{z-1})\). Lean verifies these finite sums and
+\(A-2B=\lambda_{\rm planar}/2\). The factor of two distinguishes the
+action Laplacian from the squared-difference transport symbol.
+
+There is a paper-level direct-method existence argument for an
+opposite-phase interface. Minimize the infinite sum of the nonnegative
+on-site excess \(U_\omega-U_{\min}\) and the normal-bond energy among
+profiles odd about the central bond, with \(r_z,u_z\ge0\) for \(z\ge1\).
+The sign-step competitor has finite excess 2166. A minimizing sequence
+with energy at most 2167 has each site's pair in a common compact
+sublevel, because \(U_\omega\) is coercive. Diagonal subsequence
+selection gives pointwise convergence; the energy, a supremum of finite
+nonnegative sums, is lower semicontinuous and attains its infimum.
+The factorization above shows that the positive quadrant's only
+on-site minimum is \((19/2,513/32)\). Finite excess therefore forces
+this far-field limit on the positive half-line, and oddness gives the
+negative limit on the other half-line.
+
+The minimizer has strict positive fields on the positive half-line.
+If some \(r_j=0\), choose a zero with \(r_{j+1}>0\), possible because
+the tail approaches the positive vacuum. The one-sided derivative of
+the energy when raising \(r_j\) is negative: the chi spring contributes
+\(-12(r_{j-1}+r_{j+1})\) for \(j>1\), with the central-bond version
+also negative; the area term is nonpositive since \(u,q=ru\ge0\).
+This contradicts minimality. With all \(r_j>0\), the same argument
+at a zero \(u_j\) adjacent to positive \(u_{j+1}\) uses the negative
+area derivative \(-(12/361)r_j(q_{j-1}+q_{j+1})\). Thus the sign
+constraints are inactive. Finite-support variations give both native
+layer recurrences, including the central layer by odd symmetry.
+Stage 13 then lifts this profile to an exact native rotating history,
+and its chi clock is nonzero at every site.
+
+This argument uses standard compactness and lower-semicontinuity facts;
+its infinite-volume steps, the strict-positivity argument, and the
+profile's construction are **not yet formalized in Lean**. They should
+be reviewed before treating interface existence as a verified project
+theorem. The full 12-real-component tangent, a normalizable 2D spinor
+branch, and the chi-based observer calibration remain open even if
+that existence argument is accepted.
+
+The first full-component step is formalized in Stage 17. At an axial
+occupied site \(\chi=(0,0,r)\), \(\psi=(u,0,0)\), the exact first wedge
+variation for arbitrary complex vector perturbations is
+\[
+\delta(\chi\wedge\psi)=
+(-u\,\delta\chi_1,\;-u\,\delta\chi_2-r\,\delta\psi_0,
+\;-r\,\delta\psi_1).
+\]
+The full expansion also contains \(\epsilon^2\delta\chi\wedge\delta\psi\).
+For a nonuniform interface, the second bond variation therefore includes
+both the square of the first wedge variation and a pairing of the
+*existing* background area difference with this second-order wedge.
+Lean proves the exact wedge expansion and scalar norm-square identity.
+The complete native 12-real-component operator and its spectral modes
+have not yet been assembled or proved.

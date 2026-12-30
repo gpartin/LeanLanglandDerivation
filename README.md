@@ -62,7 +62,24 @@ time history. A finite-slab numerical search finds a bond-centered sign
 change in chi with small residual and no zero-clock lattice site; run
 `python scripts/search_rotating_interface.py`. This is a candidate only.
 An infinite interface, a normalizable 2D Dirac mode, and the extension of
-the existing zero-matter Dirac theorem to that mode remain unproved.
+the existing zero-matter Dirac theorem to that mode remain unproved in Lean.
+
+Stages 14–16 strengthen this control. Lean proves the occupied bulk is a
+global minimum of the co-rotating on-site potential, and the opposite-phase
+chi/matter sign step has less native bond energy than the same-phase step.
+Lean derives the spatially varying phase response from the native matter
+gradient and proves a negative phase curvature criterion for a same-phase
+wall. The first numerical candidate meets that criterion. Run
+`python scripts/check_interface_tangent.py` for both finite-slab candidates
+and the reduced axial in-plane levels. The opposite-phase candidate has two
+concentrated, separated axial levels in that test; this does not establish
+an infinite interface, full stability, or a 2D Dirac cone. Stage 16 checks
+the in-plane Fourier coefficients against the exact weighted stencil.
+Stage 17 proves the wedge variation for all three complex components;
+the axial numerical matrix is only one restriction of that full tangent.
+The derivation document gives a paper-level variational existence argument
+for an opposite-phase infinite interface; its compactness and positivity
+steps still need formalization and independent review.
 
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about

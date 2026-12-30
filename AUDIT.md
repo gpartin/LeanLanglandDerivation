@@ -118,3 +118,32 @@ The owner build completed 7,597 jobs using C19Core commit
 `49a92eebe11889fa9c152906d7bf5aa3e10b93ff`. Printed Stage 11–13
 endpoint audits contain only `propext`, `Classical.choice`, and
 `Quot.sound`. A source scan found no `sorry` or custom `axiom`.
+Stages 14–16 add `rotating_effective_global_floor`,
+`rotating_effective_opposite_phase_vacuum`,
+`opposite_phase_step_bond_energy`, `same_phase_step_bond_extra`,
+`complex_layer_matter_force`, `native_phase_force_expansion`,
+`native_phase_force_derivative`, `phase_operator_background_zero`,
+`phase_bond_identity`, `same_phase_bond_negative_curvature`,
+`axial_fourier_coefficients`, and
+`axial_coefficients_recover_planar_symbol`. These are exact symbolic
+statements from the pinned action or its C19 stencil. The global floor
+belongs to the co-rotating auxiliary potential. The phase-curvature
+theorem assumes an exact same-phase profile and the explicit inequality
+`r 2 * u 2 < 2 * a * b`; finite numerical roots do not discharge that
+existence premise. The axial tangent script omits other native vector
+components. Infinite interface attainment, full stability, and a 2D
+Dirac law remain outside the proved Lean scope.
+The derivation now records a paper-level direct-method argument for an
+infinite opposite-phase profile. Its diagonal compactness, lower
+semicontinuity, strict positivity, and Euler-equation steps are not Lean
+theorems. No explicit infinite profile or full stability certificate is
+available.
+Stage 17 adds `wedge_affine_expansion`,
+`occupied_wedge_tangent_components`, `occupied_wedge_expansion`, and
+`complex_normSq_symmetric_second`. The last theorem is scalar; applying
+it componentwise to a bond yields the required background-area pairing.
+It is not a completed full-component spectral operator.
+The full owner build through Stage 17 completed 7,605 jobs under the
+pinned shared environment. Direct `#print axioms` checks for the Stage
+14–17 endpoints reported only `propext`, `Classical.choice`, and
+`Quot.sound`; a Lean source scan found no `sorry` or custom `axiom`.

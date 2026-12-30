@@ -96,3 +96,44 @@ chi clock at sampled sites), derive the full time-dependent coupled tangent,
 then prove a normalizable transverse mode and its two-dimensional in-plane
 Dirac law. Translation uniformity in the plane by itself does not confer
 localization or a physical projection into the 3D lattice.
+
+The Stage 11–13 same-phase bond-centered lead fails a more direct check:
+Stage 15 derives the native phase derivative for arbitrary layer phase
+perturbations and proves a negative two-site curvature condition. The
+finite-slab root meets that condition numerically and its restricted
+phase Hessian has a localized negative level. We should not use it as a
+stable electron background. Opposite signs of chi and matter across the
+bond reduce the exact wedge-area cost and give a different finite-slab
+candidate without that negative phase level. This does not establish
+full dynamical stability; imaginary chi and the other vector components
+were not included in the finite tangent matrix.
+
+The two concentrated axial amplitude/chi levels on the alternate
+candidate are gapped and separate at zero in-plane momentum. Their
+smooth, even in-plane variation does not demonstrate a two-dimensional
+Dirac law; a massive Dirac branch could also look quadratic near zero.
+A mode could exist in an untested component sector, so this
+is a scoped negative control, not a theorem that no surface Dirac mode
+can arise from the action. The next proof gate is the exact infinite
+opposite-phase profile; after that the full coupled tangent and its
+normalizable spinor modes must be derived. The prior zero-matter Dirac
+theorem remains valid on its own uniform-vacuum assumptions.
+
+The paper-level direct-method argument for an opposite-phase infinite
+interface uses the global occupied well and a finite-energy step
+competitor. Its compactness and one-sided variation steps require
+independent review and Lean formalization before interface existence
+is counted as machine verified. It does not address stability or the
+full spinor spectrum.
+The occupied far-field amplitude and opposite-phase boundary sector are
+prepared configurations. The action supports the displayed balance,
+but no native selection mechanism for that CMB state or this interface
+sector has been proved. These results do not supply a Hecke action or
+advance the Langlands correspondence claim by themselves.
+
+The exact full wedge variation shows explicitly which transverse vector
+components the axial script omits. It also contains a quadratic wedge
+term whose pairing with the pre-existing area difference enters the
+interface Hessian. Any full-mode calculation that keeps only the square
+of the first wedge variation would miss that term. Stage 17 records the
+required algebra, but does not classify the full operator.

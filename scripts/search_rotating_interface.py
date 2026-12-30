@@ -1,8 +1,10 @@
-"""Numerical search lead for the exact Stage13 rotating-layer equations.
+"""Numerical same-phase lead for the exact Stage13 rotating-layer equations.
 
 Run: python scripts/search_rotating_interface.py
 Requires NumPy and SciPy. This finds finite-slab approximations only. It
 does not prove an infinite solution, stability, or a surface Dirac mode.
+Stage15 gives a negative phase-curvature criterion met by this candidate;
+see check_interface_tangent.py for the opposite-phase alternative.
 """
 
 import numpy as np
