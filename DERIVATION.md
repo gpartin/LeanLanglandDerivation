@@ -11,9 +11,11 @@ gives
 
 On `kz=0`, this is `40 − 16(cx+cy) − 8 cx cy`. The deliberately prepared
 `kx=ky=π/2` mode has `cx=cy=0`, hence `λ=40` and `19²+λ=401`.
-The exact sum-to-cosine identity is checked symbolically here and imported
-from C19Core's definition, but its finite 18-offset expansion has **not yet
-been formalized in this repository**.
+The exact sum-to-cosine identity is proved from the finite 18-offset
+C19Core symbol in `native_symbol_cartesian`. This proof follows the already
+published `LeanLorentz.transport_cartesian` pattern at commit
+`cac88cf1bc98873871b50d9416b58c112087788f`; it is reused mathematics,
+not an independently discovered correspondence.
 
 For nonzero complex `x,y`, put `cx=(x+x⁻¹)/2`, `cy=(y+y⁻¹)/2`.
 Algebraic rearrangement gives the level family

@@ -7,6 +7,21 @@ point on the curve. -/
 
 namespace LeanLanglandDerivation
 
+set_option maxHeartbeats 1800000 in
+/-- Exact finite weighted C19 sum, with no continuum approximation. Proof
+pattern from LeanLorentz.transport_cartesian at cac88cf1bc98873871b50d9416b58c112087788f. -/
+theorem native_symbol_cartesian (k : LeanDirac.LatticeMomentum) :
+    LeanDirac.c19TransportSymbol k =
+      48 - 8 * (Real.cos (k 0) + Real.cos (k 1) + Real.cos (k 2) +
+        Real.cos (k 0) * Real.cos (k 1) +
+        Real.cos (k 0) * Real.cos (k 2) +
+        Real.cos (k 1) * Real.cos (k 2)) := by
+  simp only [LeanDirac.c19TransportSymbol, LeanDirac.c19Character,
+    LeanDirac.normSq_one_sub_exp_I]
+  norm_num [LeanDirac.c19Weight, LeanDirac.c19PhaseAngle, LeanDirac.c19Coord,
+    Fin.sum_univ_succ, Real.cos_add, Real.cos_sub, Real.cos_neg]
+  ring
+
 def cosineSymbol (cx cy cz : ℝ) : ℝ :=
   48 - 8 * (cx + cy + cz) - 8 * (cx*cy + cx*cz + cy*cz)
 
@@ -104,6 +119,7 @@ theorem exceptional_parameter_factor (t : ℚ) :
   tauto
 
 #print axioms torus_level_iff
+#print axioms native_symbol_cartesian
 #print axioms quartic_factor
 #print axioms fiber_discriminant_factor
 #print axioms exceptional_parameter_factor

@@ -1,8 +1,8 @@
 # Red-team review
 
-1. The native symbol's cosine expansion is mathematically elementary but not
-   yet a Lean theorem reducing the actual C19Core finite sum. The current
-   algebraic stage begins from the displayed cosine formula.
+1. The native symbol's cosine expansion has a pre-existing Lean proof in
+   LeanLorentzInvariance. The local stage follows that proof pattern. It does
+   not create independent evidence for a new correspondence.
 2. A spectral level is selected by analysis, not demonstrated to be selected
    by the native two-field dynamics. The quarter-wave mode is explicit
    preparation.
@@ -19,6 +19,6 @@
    relations have been found or formalized. Assigning primes after the fact
    would not answer the emergence question.
 
-The most valuable next proof is the native finite-sum-to-cosine identity,
-followed by a rigorous compactification/Jacobian map. The stronger physical
+The most valuable next proof is a rigorous compactification/Jacobian map,
+followed by bad-prime arithmetic. The stronger physical
 emergence claim remains open.

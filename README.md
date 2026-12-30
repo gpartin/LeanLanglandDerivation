@@ -14,5 +14,6 @@ the full planar family. See [DERIVATION.md](DERIVATION.md) for equations and
 
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
-all primes. Full source build and public repository publication are pending;
-see [AUDIT.md](AUDIT.md) for precise status.
+all primes. The pinned C19Core stencil and local Lean stage have compiled;
+public repository publication is pending. See [AUDIT.md](AUDIT.md) for precise
+status.
