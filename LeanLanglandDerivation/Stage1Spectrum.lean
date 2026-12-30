@@ -62,6 +62,37 @@ theorem quarter_wave_curve : algebraicLevel (40:ℂ) Complex.I Complex.I := by
 
 def quartic (x : ℚ) : ℚ := 3*x^4-8*x^3-10*x^2-8*x+3
 
+def affineEquation (x y : ℚ) : ℚ :=
+  (x^2+4*x+1)*(y^2+4*y+1)-16*x*y
+
+def quarticCoordinate (x y : ℚ) : ℚ :=
+  (x^2+4*x+1)*y+2*(x^2+1)
+
+/-- An exact polynomial identity behind the rational curve map. -/
+theorem affine_quartic_identity (x y : ℚ) :
+    quarticCoordinate x y ^ 2 - quartic x =
+      (x^2+4*x+1)*affineEquation x y := by
+  unfold quarticCoordinate quartic affineEquation
+  ring
+
+theorem affine_to_quartic (x y : ℚ) (h : affineEquation x y = 0) :
+    quarticCoordinate x y ^ 2 = quartic x := by
+  have e := affine_quartic_identity x y
+  rw [h, mul_zero] at e
+  exact sub_eq_zero.mp e
+
+theorem quartic_to_affine (x v : ℚ) (hA : x^2+4*x+1 ≠ 0)
+    (hv : v^2 = quartic x) :
+    affineEquation x ((v-2*(x^2+1))/(x^2+4*x+1)) = 0 := by
+  let y := (v-2*(x^2+1))/(x^2+4*x+1)
+  have hcoord : quarticCoordinate x y = v := by
+    dsimp [quarticCoordinate,y]
+    rw [mul_div_cancel₀ _ hA]
+    ring
+  have e := affine_quartic_identity x y
+  rw [hcoord,hv,sub_self] at e
+  exact (mul_eq_zero.mp e.symm).resolve_left hA
+
 theorem quartic_factor (x : ℚ) :
     quartic x = (x^2-4*x+1)*(3*x^2+4*x+3) := by
   unfold quartic
@@ -121,6 +152,8 @@ theorem exceptional_parameter_factor (t : ℚ) :
 #print axioms torus_level_iff
 #print axioms native_symbol_cartesian
 #print axioms quartic_factor
+#print axioms affine_to_quartic
+#print axioms quartic_to_affine
 #print axioms fiber_discriminant_factor
 #print axioms exceptional_parameter_factor
 

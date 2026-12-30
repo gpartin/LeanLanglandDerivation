@@ -31,8 +31,10 @@ As a quadratic in `y`, the level-40 equation has discriminant
 `(x²−4x+1)(3x²+4x+3)`. Direct invariant arithmetic gives `I=16`,
 `J=−20608`, and `4I³−J²=−424673280 ≠ 0`. The proposed short
 Weierstrass equation is `Y²=X³−432X+556416`; its verified `j` candidate
-is `−1/15`. A birational map, smooth compactification proof and Jacobian
-identification are still needed before treating that equation as derived.
+is `−1/15`. The rational map from the affine spectral equation to the
+quartic and its inverse away from the stated denominator are now Lean
+theorems. Smooth compactification and identification of the **Jacobian**
+remain open.
 
 For the family put `t=36−λ/2`. Its quadratic-in-`y` discriminant factors as
 `(−tx+2x²+8x+2)(−tx+6x²+24x+6)`.
@@ -55,3 +57,19 @@ As a control, a face-only stencil with the same face weights has symbol
 reach the native `λ=40` level. This fixed-normalization comparison does not
 show that genus-one dispersion curves are unique to C19. Comparable levels
 and alternative stencils still require investigation.
+
+## Local obstruction to identifying the curve with its Jacobian
+
+The bihomogeneous closure in `P¹×P¹` is
+`(X²+4XZ+Z²)(Y²+4YW+W²)=16XYZW`.
+Each projective coordinate pair over `ℚ₂` can be scaled to integral
+coordinates with at least one odd entry. Its quadratic factor modulo eight
+is then one of `1`, `5`, or `6`. None of their pairwise products is zero
+modulo eight; the right side is zero. Lean checks the finite residue statement
+in `no_primitive_projective_solution_mod8`. The step from `ℚ₂` coordinates
+to primitive residues is explained here but not yet formalized in Lean.
+
+Thus the projective curve has no `ℚ₂` point and no `ℚ` point. It cannot be
+isomorphic over `ℚ` to its Jacobian, which has a rational identity point.
+The candidate Jacobian equation may still be correct: a genus-one torsor can
+have the same good-prime point counts as its Jacobian without a rational point.
