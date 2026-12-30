@@ -394,7 +394,9 @@ For \(s\le\omega^2<361\), writing \(t=361-s\ge0\) gives
 \(Q=256t^4+138624t^3+56298672t^2+20323820592t
 +2530550893109>0\). For \(s\ge\omega^2\), the on-site energy is
 nonnegative, above the negative occupied floor. The bulk therefore has
-an on-site double well in the chi sign. The exact opposite-phase sign
+an on-site double well in the chi sign **within the real axial slice**.
+The full complex occupied vacua are connected by a common phase path,
+as Stage 25 shows below. The exact opposite-phase sign
 step has bond cost 2166; keeping the same matter phase adds
 \(6(513/32)^2\) in wedge-area cost.
 
@@ -664,3 +666,34 @@ This is a negative direction of the finite co-rotating energy tangent.
 It does not alone establish time-domain instability, nor identify any
 of these tangent channels with the two Dirac copies. The wall-to-spinor
 map has only been derived in the separate free uniform-vacuum setting.
+
+## Common-phase escape from the occupied sign wall
+
+At the two endpoints, both occupied fields change sign. The path
+`χ(θ)=exp(iθ)(19/2)e₂`, `Ψ(θ)=exp(iθ)(513/32)e₀`,
+`0≤θ≤π`, stays within the native complex field space. Lean proves
+both densities and the co-rotating on-site potential are constant,
+and `θ=π` reaches the opposite endpoint. The wedge rotates with
+phase `exp(2iθ)`.
+
+For two adjacent phases `z,w`, the reduced normal-bond cost is
+
+```
+6(19/2)² |w-z|² + (6/361)((19/2)(513/32))² |w²-z²|².
+```
+
+On `n` equal steps `z_j=exp(iπj/n)`, each bond has the same cost.
+Stage 25 verifies the exact sum and the upper bound
+
+```
+E_n ≤ [6(19/2)² + (24/361)((19/2)(513/32))²] π²/n.
+```
+
+Therefore the cost can be arbitrarily small with the endpoints fixed,
+while the single sign step costs 2166. The earlier direct-method
+argument may still produce a minimizer in the **restricted real axial
+class**, but it does not produce a positive-tension global minimizer
+in the full native complex field class. A time-stabilized or metastable
+texture is not excluded by this comparison. The occupied uniform bulk
+passes a full finite-slab tangent control with no negative eigenvalues
+within numerical precision, but it has no localized surface.

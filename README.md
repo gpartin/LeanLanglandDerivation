@@ -144,6 +144,15 @@ in the earlier occupied wall candidate. This is a co-rotating energy
 test, not a time-instability or surface-Dirac theorem. See
 [TWO_COPY_SURFACE_TEST.md](TWO_COPY_SURFACE_TEST.md).
 
+Stage 25 gives a stronger background control. The opposite occupied
+states are connected by a common native complex phase of chi and psi.
+Lean proves their on-site energy is constant along that path and that
+the normal-bond energy of a wide equal-step rotation can be made
+arbitrarily small. The original sign step costs 2166; a 16-bond
+rotation costs about 1272. The uniform occupied bulk has no negative
+full-field tangent levels in the numerical control, but no localized
+surface. See [PHASE_WALL_OBSTRUCTION.md](PHASE_WALL_OBSTRUCTION.md).
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

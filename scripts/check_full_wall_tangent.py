@@ -63,16 +63,20 @@ def unpack(x, n):
 def main():
     layers = int(sys.argv[1]) if len(sys.argv) > 1 else 24
     matter_sign = int(sys.argv[2]) if len(sys.argv) > 2 else -1
-    if matter_sign not in (-1, 1):
-        raise ValueError("matter_sign must be -1 or 1")
-    r, u, err = solve(layers, matter_sign)
+    if matter_sign not in (-1, 0, 1):
+        raise ValueError("matter_sign must be -1, 0 (uniform bulk), or 1")
+    if matter_sign == 0:
+        r = np.full(2*layers, R)
+        u = np.full(2*layers, U)
+    else:
+        r, u, err = solve(layers, matter_sign)
     n = len(r)
     psi = np.zeros((n, 3), complex)
     chi = np.zeros((n, 3), complex)
     psi[:, 0], chi[:, 2] = u, r
-    left_p = np.array([matter_sign*U, 0, 0], complex)
+    left_p = np.array([(matter_sign or 1)*U, 0, 0], complex)
     right_p = np.array([U, 0, 0], complex)
-    left_c = np.array([0, 0, -R], complex)
+    left_c = np.array([0, 0, (-R if matter_sign else R)], complex)
     right_c = np.array([0, 0, R], complex)
     x0 = pack(psi, chi)
 
@@ -93,12 +97,15 @@ def main():
 
     # The restricted block is checked against the older independent code.
     indices = np.r_[6*n+np.arange(n)*3+2, np.arange(n)*3+0]
-    reduced, phase = hessians(r, u, matter_sign)
-    block_error = np.max(abs(jac[np.ix_(indices, indices)]-reduced))
-    assert block_error < 1e-5, block_error
-    phase_indices = 3*n+np.arange(n)*3+0
-    phase_error = np.max(abs(jac[np.ix_(phase_indices, phase_indices)]-phase))
-    assert phase_error < 1e-5, phase_error
+    if matter_sign:
+        reduced, phase = hessians(r, u, matter_sign)
+        block_error = np.max(abs(jac[np.ix_(indices, indices)]-reduced))
+        assert block_error < 1e-5, block_error
+        phase_indices = 3*n+np.arange(n)*3+0
+        phase_error = np.max(abs(jac[np.ix_(phase_indices, phase_indices)]-phase))
+        assert phase_error < 1e-5, phase_error
+    else:
+        block_error = phase_error = float("nan")
 
     # A transverse chi component does not vary the wedge at first order
     # around the axial-chi / axial-matter wall. Its native Hessian block is
@@ -113,7 +120,8 @@ def main():
     site = np.arange(n)-n/2+0.5
     trial = np.exp(-site**2/(2*3.0**2))
     trial_rayleigh = float(trial@predicted@trial/(trial@trial))
-    assert trial_rayleigh < 0
+    if matter_sign:
+        assert trial_rayleigh < 0
 
     eigenvalues, eigenvectors = eigh(jac)
     center = np.zeros(len(x0))

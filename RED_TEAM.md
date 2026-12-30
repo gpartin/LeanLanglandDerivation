@@ -194,6 +194,17 @@ candidate failures, not a theorem that a future chi-supported surface
 spinor cannot carry another correspondence. The exact Dirac spin-return
 theorem remains in the separate Dirac repo, not imported here.
 
+Stage 25 finds a more basic failure of the prepared opposite-phase wall.
+Its occupied endpoints lie on one connected complex phase orbit.
+An arbitrarily wide common chi/psi phase rotation keeps the on-site
+energy constant while the normal-bond cost tends to zero. Lean proves
+the action-restricted bond formula, equal-step sum and `O(1/n)` bound.
+The earlier axial real minimization never varied this common phase;
+it therefore cannot certify a globally stable native surface. A
+metastable rotating texture is not excluded by this energy comparison,
+but the full finite-wall tangent already has a negative transverse
+direction. No native two-copy surface or Hecke operator follows.
+
 Stage 24 corrects a possible ambiguity: the external Dirac proof has two
 internal four-component copies. The new Lean transport control includes
 both, and neither stays on a strictly isolated plane. The fuller numerical

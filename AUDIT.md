@@ -257,3 +257,28 @@ The full owner build through Stage 24 completed 7,619 jobs with pinned
 C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` in the shared
 environment. `git diff --check` passed; the Lean source scan found no
 `sorry`, `admit`, or custom `axiom`.
+
+Stage 25 proves `occupied_phase_chi_density`,
+`occupied_phase_psi_density`, `occupied_phase_wedge`,
+`phase_rot_unit`, `phase_rot_pi`,
+`occupied_phase_onsite_constant`, `occupied_phase_bond_sign_step`,
+`occupied_phase_bond_closed_form`,
+`occupied_phase_bond_rotation_invariant`,
+`phase_wall_site_endpoint`, `equal_step_energy_is_bond_sum`,
+`phase_step_cost_bound`, `equal_step_phase_wall_energy_bound`,
+`equal_step_phase_wall_energy_arbitrarily_small`, and
+`opposite_sign_step_is_not_full_phase_minimum`. The bond formula is
+the explicit normal-direction restriction with native C19 weights;
+a general theorem equating it with the infinite planar action is not
+claimed. All printed endpoint axiom sets contain only `propext`,
+`Classical.choice`, and `Quot.sound`.
+
+The uniform occupied bulk numerical control has zero force and no
+negative full-component finite-slab levels at 48 and 80 layers, within
+about `1e-10` numerical precision. This is not a surface-mode proof.
+`scripts/check_phase_wall_energy.py` reproduces the finite-width
+energy values; the arbitrary-small bound itself is formalized in Lean.
+The full owner build through Stage 25 completed 7,633 jobs with pinned
+C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` in the shared
+environment. `git diff --check` passed and the Lean source scan found
+no `sorry`, `admit`, or custom `axiom`.

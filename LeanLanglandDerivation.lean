@@ -22,3 +22,4 @@ import LeanLanglandDerivation.Stage21ChiReturnScreen
 import LeanLanglandDerivation.Stage22TwoStepChiResponse
 import LeanLanglandDerivation.Stage23SpinReturnControl
 import LeanLanglandDerivation.Stage24TwoCopySurfaceControl
+import LeanLanglandDerivation.Stage25PhaseWallControl
