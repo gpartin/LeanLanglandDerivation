@@ -34,5 +34,5 @@ specific to C19. No native Hecke action or Langlands mechanism has been proved.
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;
-public repository publication is pending. See [AUDIT.md](AUDIT.md) for precise
+the public repository is available for review. See [AUDIT.md](AUDIT.md) for precise
 status.
