@@ -24,3 +24,4 @@ import LeanLanglandDerivation.Stage23SpinReturnControl
 import LeanLanglandDerivation.Stage24TwoCopySurfaceControl
 import LeanLanglandDerivation.Stage25PhaseWallControl
 import LeanLanglandDerivation.Stage26LiveCoreDressing
+import LeanLanglandDerivation.Stage27RotatingCoreFrame

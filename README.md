@@ -164,6 +164,14 @@ while the wedge-neutral launch leaves its neutral channel on the first
 update. This does not construct an occupied Dirac spinor map. See
 [LIVE_CORE_SPIN_PROBE.md](LIVE_CORE_SPIN_PROBE.md).
 
+Stage 27 proves that the full native two-field update commutes with the
+rotating core's component frame for arbitrary fields and unit phases.
+An independent analytic real-linear tangent check finds that the literal
+transverse matter readout drives chi and spans more than 16 real
+directions under repeated tangent action on two periodic boxes. This
+does not exclude a different dressed Dirac sector. See the Stage 27
+section of [LIVE_CORE_SPIN_PROBE.md](LIVE_CORE_SPIN_PROBE.md).
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

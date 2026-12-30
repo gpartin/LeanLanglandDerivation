@@ -299,3 +299,17 @@ probe reproduces its periodic finite-time controls from included code
 and needs only NumPy and SciPy. Numerical localized-core existence and
 long-time stability are not Lean theorems. Neither an occupied cubical
 spinor embedding nor an invariant eight-component sector has been proved.
+
+Stage 27 proves `core_frame_wedge`, `core_chi_frame_density`,
+`core_psi_frame_density`, `core_frame_matter_adjoint`,
+`core_frame_chi_adjoint`, `core_chi_frame_lap`,
+`core_area_frame_lap`, `core_frame_area_lap`,
+`core_frame_matter_gradient`, `core_frame_chi_gradient`, and
+`core_frame_native_next`. The last three are exact action-derived
+infinite-lattice covariance statements; the proof imports the pinned
+C19Core gradients and stencil. Every printed axiom set contains only
+`propext`, `Classical.choice`, and `Quot.sound`. The finite-box analytic
+tangent and Krylov rank test in `scripts/check_live_core_tangent.py` is
+numerical, not a Lean theorem or a proof of a complete occupied Dirac
+sector. An infinite-lattice derivative theorem, invariant sector, and
+intertwining map remain unproved.
