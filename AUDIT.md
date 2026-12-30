@@ -193,3 +193,15 @@ The chi feedback control adds `native_chi_face_gradient`,
 Stage 20. They use the pinned chi gradient, centered update, and exact
 18-direction weights. Their printed axiom sets contain only `propext`,
 `Classical.choice`, and `Quot.sound`. No full chi return is claimed.
+
+Stage 21 proves `chi_neighbor_two_bond_return` for the weighted spatial
+neighbor-transfer operator acting twice on a point source. This is an exact
+stencil identity with coefficient 36, not a theorem about the full two-step
+action evolution or prime-indexed Hecke return. Its printed axiom set contains
+only `propext`, `Classical.choice`, and `Quot.sound`. See
+`MECHANISM_SCREEN.md` for the ten-candidate test ledger.
+The full owner build through Stage 21 completed 7,613 jobs with pinned
+C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff` in the shared
+environment. The Lean source scan found no `sorry`, `admit`, or custom
+`axiom`; `git diff --check` passed. The independent point-count script
+matched 43 good primes through 199, which is evidence only.

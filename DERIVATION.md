@@ -577,3 +577,11 @@ six faces of weight two and twelve edges of weight one give 36. This
 is a fixed geometric path weight. The sum does not assert that all these
 paths make a full dynamical return, or that an action-selected
 prime-indexed operation has the `pI` term of the weight-two Hecke law.
+
+Stage 21 defines the native stencil's neighbor-transfer part
+`(Nf)(s)=Σ_d w_d f(s+d)` and a point source `f=aδ₀`. It proves
+`(N²f)(0)=aΣ_d w_d w_{-d}=36a`. This calculation isolates the spatial
+out-and-back path. The full field update also contains on-site terms, the
+centered time recurrence, and coupling to matter. The formula therefore
+cannot be read as the complete chi-mediated two-step response. Its fixed
+coefficient does not supply the variable `p` in a Hecke prime-square relation.

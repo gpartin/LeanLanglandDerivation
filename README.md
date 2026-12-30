@@ -115,6 +115,12 @@ The fixed C19 two-bond reversal weight sum is 36. This verifies an outward
 chi leg and a geometric path count; it does not yet prove a complete
 chi-mediated return or the variable prime correction in a Hecke rule.
 
+Stage 21 formalizes that spatial path calculation as an operator identity:
+`chi_neighbor_two_bond_return` gives `36a` for a point-source chi displacement.
+It omits the time update and nonlinear matter response by design. The
+[ten-route mechanism screen](MECHANISM_SCREEN.md) records which candidate
+operators fail, which leads remain open, and the next discriminating test.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

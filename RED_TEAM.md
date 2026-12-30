@@ -167,6 +167,14 @@ native evolution and satisfy the Hecke relations with independently
 derived eigenvalues. Neither the elliptic curve nor the 2D interface
 currently supplies that bridge.
 
+The ten-route screen in `MECHANISM_SCREEN.md` makes this obstruction more
+specific. Stage 21 verifies a spatial chi return of 36 for a prepared point
+source. Treating that number as the `p` in a good-prime Hecke correction would
+be invalid: it is fixed by the 19-point stencil, and the theorem does not
+evolve the coupled fields for two time steps. A prime-dependent correction
+must be derived from a natural family of states or operators, not relabeled
+after calculating a path count.
+
 The exact full wedge variation shows explicitly which transverse vector
 components the axial script omits. It also contains a quadratic wedge
 term whose pairing with the pre-existing area difference enters the
