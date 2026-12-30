@@ -1,7 +1,7 @@
 # Exact stencil to arithmetic curve
 
-C19Core pin: `49a92eebe11889fa9c152906d7bf5aa3e10b93ff`; Lean 4.36.0;
-Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` through C19Workspace.
+Original derivation snapshot: C19Core `49a92eebe11889fa9c152906d7bf5aa3e10b93ff`, Lean 4.36.0, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
+Current staged compatibility snapshot: C19Core `6e13055f085dd4d867eaabdab9ec70e44fb68b7c`, Lean 4.37.0, Mathlib `b19a33db3379b26e9dd8e640ee93c4f0548fca0a`.
 The six face offsets have weight 2 and the twelve edge offsets have weight 1.
 The exact native transport symbol is the weighted sum of squared differences
 of lattice characters. Pairing opposite offsets and using cosine addition

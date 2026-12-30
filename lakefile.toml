@@ -7,4 +7,4 @@ name = "LeanLanglandDerivation"
 [[require]]
 name = "C19Core"
 git = "https://github.com/gpartin/C19Core.git"
-rev = "49a92eebe11889fa9c152906d7bf5aa3e10b93ff"
+rev = "6e13055f085dd4d867eaabdab9ec70e44fb68b7c"
