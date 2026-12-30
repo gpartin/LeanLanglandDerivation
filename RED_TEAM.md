@@ -70,6 +70,10 @@ dents, or modes embedded in the continuum. A physical surface electron
 would need a stationary coupled background, normalizable transverse
 profile, effective two-dimensional Dirac dynamics, and a chi-calibrated
 observer readout. None is established here.
+The free 3D Dirac equation **is** formally derived from the substrate
+action in LeanDiracDerivation's `substrate_action_mode_to_free_dirac`.
+The open point is extending that scoped uniform-vacuum theorem to an
+action-supported nonuniform interface and deriving its bound 2D mode.
 The fixed-texture calculation does not establish that its background
 solves the current χ equation; stability and dynamics must be checked
 before interpreting the quadratic form as a physical surface spectrum.

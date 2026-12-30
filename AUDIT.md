@@ -76,6 +76,14 @@ assumes nonnegative bond weights and a nonzero normalization
 scale; fixed-magnitude specialization assumes every site's chi density
 is `chi0²`. It is a quadratic-form bound, not an interface existence or
 eigenmode theorem.
+The established Dirac input is
+`LeanDirac.substrate_action_mode_to_free_dirac` in public
+LeanDiracDerivation revision `9b54f451301d18e31cd03aba5b3ec68f23e60e01`.
+It is a uniform-vacuum action-tangent theorem with a finite-C19 remainder;
+this project cites it rather than importing the separate Dirac package.
+The two projects pin different Core commits, but the relevant `Action.lean`
+blob is identical at both pins. No imported theorem here yet extends the
+Dirac factorization to a nonuniform chi interface.
 The full build including Stage 10 completed successfully (7,577 Lake jobs).
 Its printed endpoint audits contain only `propext`, `Classical.choice`,
 and `Quot.sound`; no `sorry` or custom axiom appears in the Lean source.

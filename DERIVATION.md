@@ -279,8 +279,20 @@ make the *quadratic ψ energy* dip below the uniform mass floor. The signed
 mass wall used in the textbook continuum surface-Dirac construction is
 not supplied by this native fixed-magnitude texture.
 
-For comparison, the already-established **uniform-vacuum continuum**
-Dirac Hamiltonian is `H₃=αₓpₓ+αᵧpᵧ+α_zp_z+βm`. At `p_z=0`, its two
+The existing LeanDiracDerivation theorem
+`LeanDirac.substrate_action_mode_to_free_dirac` at shared-workspace revision
+`9b54f451301d18e31cd03aba5b3ec68f23e60e01` derives the scoped free
+Dirac equation from the substrate-action tangent at a uniform vacuum.
+Its Core pin is `08d4e14fc0b26857a08f631224cb58794a5abeae`; the
+`C19Core/Action.lean` source blob there is identical to the blob at this
+project's Core pin `49a92eebe11889fa9c152906d7bf5aa3e10b93ff`.
+We use that **proved** 3D Dirac result as the starting point for the
+surface question, while Stage 10 independently expands the current action
+at nonuniform fixed χ. The Dirac theorem's uniform-background hypotheses
+cannot simply be dropped.
+
+The proved **uniform-vacuum continuum** Dirac Hamiltonian is
+`H₃=αₓpₓ+αᵧpᵧ+α_zp_z+βm`. At `p_z=0`, its two
 four-spinor coordinate blocks `(0,3)` and `(1,2)` carry respectively
 `H₊=[[m,pₓ−ipᵧ],[pₓ+ipᵧ,−m]]` and
 `H₋=[[m,pₓ+ipᵧ],[pₓ−ipᵧ,−m]]`. That is a valid algebraic 2D Dirac

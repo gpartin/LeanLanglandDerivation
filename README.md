@@ -49,6 +49,9 @@ static chi texture from the current action, including its chi spring.
 At fixed chi magnitude, orientation changes cannot lower the psi tangent
 energy below its uniform mass floor. A self-consistent coupled interface
 or magnitude dent would require a separate calculation.
+The free 3D Dirac equation is already derived from the substrate-action
+tangent in LeanDiracDerivation. This project tests the additional interface
+conditions needed for a confined 2D mode; it does not rederive that theorem.
 
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
