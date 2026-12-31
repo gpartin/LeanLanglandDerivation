@@ -398,3 +398,19 @@ finite-box numerical controls, not Lean theorems. The free Dirac readout
 at separate `LeanDiracDerivation` commit
 `76cd3496654f598c2e90181df35bd749c8364624` is reviewed, not
 imported into this build or extended to the occupied core.
+
+Stage 34 proves `transverse_area_adjoint_not_complex_linear`,
+`clock_rescaling_keeps_area_antilinearity`,
+`nambu_area_chi_physical`, `nambu_area_chi_add`,
+`nambu_area_chi_smul`, `physical_nambu_not_closed_under_I`,
+`readout_conjugated_shift_composition`, and
+`readout_conjugated_shift_not_coprime_hecke`. The first two are
+conditional local theorems with a nonzero background area channel;
+they do not assert that every subspace of the full tangent fails to
+admit a new complex structure. The doubled coordinate only linearizes
+this local response. The readout-conjugated translation no-go applies
+to reversible coordinate changes of bare translations, not new
+chi-driven operations. The finite-box script independently finds
+nonzero background area and nonzero complex-linearity defects in the
+prepared numerical core. Printed axiom sets contain only `propext`,
+`Classical.choice`, and `Quot.sound`.

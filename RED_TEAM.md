@@ -287,3 +287,15 @@ Dirac operator, nor infinite-volume mode existence. Exact parity
 combined with translation remains additive in its displacement labels;
 Lean disproves the coprime 2,3 Hecke product for this explicit native
 candidate. A true prime-indexed route is still missing.
+
+Stage 34 corrects a Stage 33 interpretation: repeated **real** force
+eigenvalues were called phase pairs, but multiplying their eigenvectors
+by `i` does not preserve the eigenspaces to numerical accuracy. The
+native occupied tangent has an anti-linear area term; Lean proves its
+local effect cannot be removed by a nonzero scalar chi clock change.
+The full numerical tangent also fails complex linearity on simple
+core inputs. An algebraic doubled coordinate represents this one term
+linearly, but no invariant finite-dimensional occupied Dirac subspace,
+spatial incidence, or physical chi readout has been established.
+Conjugating translations by a reversible readout cannot change their
+additive composition, so this route cannot yield Hecke operators.

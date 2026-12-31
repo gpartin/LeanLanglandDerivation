@@ -207,6 +207,15 @@ uniform-vacuum free Dirac readout has not been transported to this core.
 Decorating native translations with the exact chi parity still fails
 coprime prime composition. See [CHI_SUPPORTED_SPIN_GATE.md](CHI_SUPPORTED_SPIN_GATE.md).
 
+Stage 34 corrects the earlier interpretation of the repeated real
+eigenvalues: the modes are not ordinary complex phase partners. Lean
+proves a nonzero occupied area response is conjugate-linear, and that a
+scalar chi clock rescaling cannot remove this local effect. An explicit
+doubled coordinate linearizes that term algebraically, but a closed
+occupied Dirac spinor space remains unproved. Conjugating bare
+translations by any reversible readout still fails coprime Hecke
+composition. The script and gate document give the exact tests.
+
 Run `python -X utf8 scripts/check_counts.py` for exact finite-field and
 eta-product checks through prime 199. This is evidence, not a theorem about
 all primes. The pinned C19Core stencil and local Lean stage have compiled;

@@ -31,3 +31,4 @@ import LeanLanglandDerivation.Stage30SpinPrimePowerTest
 import LeanLanglandDerivation.Stage31TransverseCoreChannels
 import LeanLanglandDerivation.Stage32TransverseParity
 import LeanLanglandDerivation.Stage33BrightDarkArea
+import LeanLanglandDerivation.Stage34OccupiedComplexGate

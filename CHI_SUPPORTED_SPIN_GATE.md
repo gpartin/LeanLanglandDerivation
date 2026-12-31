@@ -151,8 +151,11 @@ real-linear transverse force tangent is independently probed with
 `python scripts/check_full_transverse_spectrum.py --side 8 --modes 6`
 and the same command with `--side 12`. The two core-localized eigenvalues
 are approximately `(-669.153327,-590.339932)` and
-`(-669.257158,-590.427223)`, respectively. Each is doubled as a real
-phase pair; that doubling is **not** two equal complex KG channels.
+`(-669.257158,-590.427223)`, respectively. Each value appears twice
+in the real spectrum. The eigenvectors are **not** ordinary complex
+phase partners: multiplying one by `i` leaves an eigen-residual of
+about `0.0176` or `6.457`, respectively. The doubling is therefore
+**not** two equal complex KG channels.
 Core shares exceed `0.99869`, and eigenpair residuals for these four
 values are below `5e-12`. The script checks real matrix symmetry.
 These are finite periodic-box force eigenvalues; the rotating two-layer
@@ -177,3 +180,43 @@ the occupied odd tangent to a cubical Dirac phase space, including the
 spatial incidence and proper-time readout. Only then can a truly native
 prime-indexed operation be tested on that space; neither parity nor
 translation provides one by itself.
+
+## Stage 34: occupied complex-structure gate
+
+The previous phase-pair wording was too strong. The full transverse
+tangent is real-linear but fails complex linearity on actual occupied
+core perturbations. The updated `check_full_transverse_spectrum.py`
+reports `||J(i v)-i J(v)||` for point inputs in chi-1, matter-0 and
+matter-2. On side 8 these are approximately `6.457`, `6.315`, and
+`1.343`; on side 12 they agree to about `0.002`. The background
+area-Laplacian components at the core are nonzero on both boxes.
+The most localized force eigenvectors likewise fail the phase-partner
+test despite their repeated real eigenvalues.
+
+Lean identifies the exact source: the pinned native area adjoint
+contains conjugated transverse matter amplitudes. For nonzero
+background area `g`, its response to input `i` differs from `i` times
+its response to input `1`. Lean proves that any nonzero **scalar** chi
+clock rescaling preserves this mismatch. This is a local necessary
+condition, not a theorem that the entire occupied tangent lacks every
+possible emergent complex structure.
+
+Lean constructs an *algebraic* doubled coordinate
+`(f,b,conj(f),conj(b))`. The local chi area response is complex-linear
+when written on the enlarged coordinate space and agrees exactly with
+the native adjoint on the physical conjugate-paired subset. This is
+Nambu-style bookkeeping, **not** an invariant occupied-core Dirac
+spinor or an additional dynamical field. To finish the spinor map we
+must account for the fact that the physical conjugate-paired subset is
+not a complex vector subspace; Lean verifies this explicitly. We must
+also prove that a finite, localized doubled subspace is closed under
+the **full two-layer update**, and derive its spatial incidence and
+chi-based time/distance readout. The measured frame leakage from the
+earlier candidate remains an obstruction to that specific subspace.
+
+For prime operations, Lean proves that conjugating bare translations
+by *any* reversible field readout still preserves their additive
+composition. Hence a mere change into chi-measured coordinates cannot
+turn the bare translations at indices 2 and 3 into a coprime Hecke
+product. A successful prime operation must alter the actual routes or
+state space, rather than relabeling existing translations.
